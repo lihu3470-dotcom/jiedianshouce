@@ -7,6 +7,9 @@
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
 | 免费节点 | 今日免费节点、Clash/Mihomo 配置、历史测试 | [免费节点](https://jiedianshouce.com/free-nodes/) |
+| Clash Verge Rev Windows 管理员自启后 TUN 短时断网 | 已安装服务、管理员自启、TUN 与冷启动短时断网的组合；上游 #8761 与未合并 #8762 | [专项排查](https://jiedianshouce.com/articles/clash-verge-rev-windows-admin-startup-tun-disconnect/)；29 日上线，GSC 当期索引与展示未知，拟 12/6、12/13 观察 |
+| Clash Verge Rev 一般 TUN 无法上网 | 不限自启的服务、路由、DNS 与节点分诊；29 日增加专项分流 | [通用排查](https://jiedianshouce.com/articles/clash-verge-rev-tun-not-working/)；旧页有历史展示，29 日逐词数据不可得 |
+| 2026-11-29 免费节点批次 | 29 号 20 份公开来源配置的双出口请求、固定下载与双来源地区证据；日期页不替代固定入口 | [29 号测试记录](https://jiedianshouce.com/free-nodes/2026-11-29/)；GSC 索引与展示未知 |
 | 2026-11-28 免费节点批次 | 28号20份公开来源配置的双出口请求、固定下载与双来源地区证据；日期页不替代固定入口 | [28号测试记录](https://jiedianshouce.com/free-nodes/2026-11-28/) |
 | 2026-11-27 免费节点批次 | 27号20份公开来源配置的双出口请求、固定下载与双来源地区证据；日期页不替代固定入口 | [27号测试记录](https://jiedianshouce.com/free-nodes/2026-11-27/) |
 | 2026-11-26 免费节点批次 | 26号20份公开来源配置的双出口请求、固定下载与双来源地区证据；日期页不替代固定入口 | [26号测试记录](https://jiedianshouce.com/free-nodes/2026-11-26/) |
