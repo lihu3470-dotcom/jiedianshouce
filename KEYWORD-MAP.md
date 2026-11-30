@@ -7,6 +7,9 @@
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
 | 免费节点 | 今日免费节点、Clash/Mihomo 配置、历史测试 | [免费节点](https://jiedianshouce.com/free-nodes/) |
+| v2rayN macOS 睡眠唤醒后 SIGABRT 崩溃 | 应用进程退出并产生macOS崩溃报告；Core启动、TUN端口及连接后断网由各自旧页承接 | [SIGABRT专项](https://jiedianshouce.com/articles/v2rayn-macos-sleep-wake-sigabrt/)；30日上线，GSC索引与展示未知，拟12/7、12/14观察 |
+| v2rayN 运行 Core 失败 | 应用仍运行时按内核日志、配置、端口和TUN阶段分流；30日补应用崩溃分流 | [Core总页](https://jiedianshouce.com/articles/v2rayn-core-start-failed/)；旧页历史表现不代表新专题表现 |
+| 2026-11-30 免费节点批次 | 20份公开配置的双出口短测、固定下载及两家地区来源证据；日期页不替代固定入口 | [30号测试记录](https://jiedianshouce.com/free-nodes/2026-11-30/)；GSC索引与展示未知 |
 | Clash Verge Rev Windows 管理员自启后 TUN 短时断网 | 已安装服务、管理员自启、TUN 与冷启动短时断网的组合；上游 #8761 与未合并 #8762 | [专项排查](https://jiedianshouce.com/articles/clash-verge-rev-windows-admin-startup-tun-disconnect/)；29 日上线，GSC 当期索引与展示未知，拟 12/6、12/13 观察 |
 | Clash Verge Rev 一般 TUN 无法上网 | 不限自启的服务、路由、DNS 与节点分诊；29 日增加专项分流 | [通用排查](https://jiedianshouce.com/articles/clash-verge-rev-tun-not-working/)；旧页有历史展示，29 日逐词数据不可得 |
 | 2026-11-29 免费节点批次 | 29 号 20 份公开来源配置的双出口请求、固定下载与双来源地区证据；日期页不替代固定入口 | [29 号测试记录](https://jiedianshouce.com/free-nodes/2026-11-29/)；GSC 索引与展示未知 |

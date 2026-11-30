@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-11-30
+
+- 上线 [v2rayN macOS 睡眠唤醒后 SIGABRT 崩溃专项](https://jiedianshouce.com/articles/v2rayn-macos-sleep-wake-sigabrt/)，依据上游开放 #10714 和未合并 PR #10717，未声称本站复现或正式修复。深修 [Core 启动失败总页](https://jiedianshouce.com/articles/v2rayn-core-start-failed/)，增加应用进程崩溃分流并收窄过强判断。
+- [30号免费节点批次](https://jiedianshouce.com/free-nodes/2026-11-30/)上线20份、10个出口地区、9个入选公开来源。1214个跨历史去重新端点中240份真实代理请求预筛、97份通过；75份双端请求及固定下载达标，74份两家地区来源一致，从中选20份。北京时间02:54:31至02:59:56短测，03:01:57至03:02:25核对所选出口地区。按用户要求，上线前未再次复测；短测不保证此刻或长期可用。
+- 首页、免费节点总页与归档、文章库、故障专题、站内搜索、RSS、sitemap、固定订阅和每日更新记录同步。37个发布文件公开HTTPS 200且哈希匹配，总包与固定订阅均为20份，sitemap为261个不重复URL。上线验收时两个订阅转换工具页缺统计标签，另行补齐；全站261/261个sitemap页面均返回200并加载一次GoatCounter。新旧文及日期页在390px和1366px视口无横向溢出或坏图。
+- 17个机场公开入口在准备阶段为14个200、3个403，没有新商业字段证据；机场榜单、枫叶位置、价格、评级及优惠未改。F190对最终三份实际HTML返回PASS。Search Console当期查询和索引报表不可得，新页收录、展示、点击与排名未知；约12月7日和14日按唯一主页面观察。
+
 ## 2026-11-29
 
 - 上线 [Clash Verge Rev 管理员自启后 TUN 短时断网专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-admin-startup-tun-disconnect/)，依据上游 #8761 和未合并的 #8762，未声称本站实机复现或已有正式修复。深修 [通用 TUN 排查文](https://jiedianshouce.com/articles/clash-verge-rev-tun-not-working/)，增加该特定场景的判断与分流入口。
