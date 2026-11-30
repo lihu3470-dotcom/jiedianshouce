@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-11-30**
+**2026-12-01**
 
-- 新增[v2rayN macOS 睡眠唤醒后 SIGABRT 崩溃排查](https://jiedianshouce.com/articles/v2rayn-macos-sleep-wake-sigabrt/)，深修 [Core 启动失败总页](https://jiedianshouce.com/articles/v2rayn-core-start-failed/)的应用崩溃分流。
-- [30号免费节点记录](https://jiedianshouce.com/free-nodes/2026-11-30/)发布20份、覆盖10个出口地区；两台不同公网出口的短时请求及固定下载达标，两家地区来源一致。按用户要求，上线前未再做节点复测，不能保证此刻可用。
-- 30号新页的 Google 收录与展示未知；机场榜单与枫叶商业展示保持原样。
+- 新增[Clash Verge Rev Windows 任务栏实例唤醒错误排查](https://jiedianshouce.com/articles/clash-verge-rev-windows-another-instance-starting/)，深修[系统代理断网总页](https://jiedianshouce.com/articles/clash-verge-rev-system-proxy-no-internet/)的症状分流。
+- [12月1日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-01/)发布20份、覆盖8个出口地区；两台不同公网出口的短时请求与固定下载达标，两家地区来源一致。上线前未再做节点复测，不能保证此刻可用。
+- 12月1日新页的 Google 收录与展示未知；机场榜单与枫叶商业展示保持原样。
 - GitHub 只同步公开方法、数量、变更和验收规则，不存放节点配置、服务器地址、私人订阅或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。

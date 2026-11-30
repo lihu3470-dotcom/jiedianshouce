@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-01
+
+- 上线 [Clash Verge Rev Windows 任务栏实例唤醒错误专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-another-instance-starting/)，依据上游开放 #8778，未声称本站实机复现或已有正式修复。深修 [系统代理开启后无法上网](https://jiedianshouce.com/articles/clash-verge-rev-system-proxy-no-internet/)，补充任务栏、托盘和网页连接三路分流，保留旧文主意图。
+- [12月1日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-01/)上线20份、8个出口地区、6个入选公开来源。13个公开来源可访问；跨历史去重得到1158个新端点，240份真实代理请求预筛、88份通过；58份双端请求与固定下载达标，57份两家地区来源一致，从中选20份。北京时间01:03:09至01:09:43短测，01:13:38至01:14:06再核对地区。上线前未重跑代理测试；短测不保证此刻或长期可用。
+- 首页、免费节点总页与归档、文章库、故障专题、站内搜索、RSS、sitemap、固定订阅和每日更新记录同步。37个发布文件公开HTTPS均为200且逐字节哈希匹配；总包和固定订阅均为20份，sitemap为263个不重复URL。新旧文及日期页的站内链接无4xx，robots、搜索、机场总页和枫叶详情返回200。
+- 机场榜单和枫叶详情在部署前后哈希相同；准备阶段17个公开入口为14个200、3个403，商业字段无新原文，价格、评级和优惠均未改。F190对最终实际HTML给出PASS。Search Console当期查询、页面和索引报表未取得，本批收录、展示、点击与排名未知；约12月8日和15日按唯一主页面观察。
+
 ## 2026-11-30
 
 - 上线 [v2rayN macOS 睡眠唤醒后 SIGABRT 崩溃专项](https://jiedianshouce.com/articles/v2rayn-macos-sleep-wake-sigabrt/)，依据上游开放 #10714 和未合并 PR #10717，未声称本站复现或正式修复。深修 [Core 启动失败总页](https://jiedianshouce.com/articles/v2rayn-core-start-failed/)，增加应用进程崩溃分流并收窄过强判断。
