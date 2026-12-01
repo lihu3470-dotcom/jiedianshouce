@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-02
+
+- 上线 [Clash Verge Rev Windows 启动报 `C:\Windows\Temp` 路径错误专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-temp-missing-startup/)，依据上游开放 #8796 与 Microsoft 临时路径文档；上游是单个用户报告，本站未复现，不称创建目录为通用修复。全文深修 [安装服务失败旧文](https://jiedianshouce.com/articles/clash-verge-rev-service-install-failed/)，清理错误归因与冲突FAQ，补官方 v2.5.7 有限范围修复历史。
+- [12月2日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-02/)上线20份、12个出口地区、9个入选公开来源。13个来源可访问；跨历史端点去重记录1216个新候选，240份真实代理请求预筛、97份通过；82份双端请求与固定下载达标，81份两家地区来源一致，从中选20份。北京时间01:17:36至01:22:42短测，01:25:21至01:25:49再核对地区；按用户要求上线前未重跑代理测试，短测不保证此刻或长期可用。
+- 首页、免费节点总页与归档、文章库、故障专题、搜索、RSS、sitemap、固定订阅和每日更新页同步。37个发布文件公开HTTPS均为200且逐字节哈希匹配；总包及固定订阅均含20份，sitemap为264个不重复URL。线上390px和1366px预览无横向溢出或坏图。
+- 机场榜单与枫叶详情部署前后服务器文件哈希相同；17个公开入口14个200、3个403，商业字段无新原文。F190对最终三份实际HTML给出PASS、问题清单为空。Search Console当期报表仍跳登录，本批收录、展示、点击及排名未知；拟12月9日和16日按唯一主页面观察。
+
 ## 2026-12-01
 
 - 上线 [Clash Verge Rev Windows 任务栏实例唤醒错误专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-another-instance-starting/)，依据上游开放 #8778，未声称本站实机复现或已有正式修复。深修 [系统代理开启后无法上网](https://jiedianshouce.com/articles/clash-verge-rev-system-proxy-no-internet/)，补充任务栏、托盘和网页连接三路分流，保留旧文主意图。
