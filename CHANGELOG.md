@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-03
+
+- 上线 [Clash Verge Rev IPv6配置覆盖与DIRECT无路由专项](https://jiedianshouce.com/articles/clash-verge-rev-ipv6-false-overridden-direct-no-route/)，依据上游开放#8816、客户端源码及Mihomo文档；上游是单个用户报告，本站未复现。深修[DNS解析故障旧文](https://jiedianshouce.com/articles/proxy-dns-failure/)，补“已解析却在DIRECT IPv6连接阶段无路由”分流，保留旧页主意图、目录与FAQ锚点。
+- [12月3日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-03/)上线20份、12个已核验IPv4出口地区、10个公开来源。13个来源HTTP 200；跨历史去重后1232个新候选，240份真实代理请求预筛、82份通过；64份双出口各至少9/10请求与固定下载达标、62份已观察IPv4出口由两家地区来源核验一致。北京时间00:37:34至00:42:50短测，00:58:26至00:59:07重核入选IPv4出口；部分IPv6出口地区未核验。按用户要求上线前未再复测，不保证此刻可用。
+- 首页、免费节点总页与归档、文章库、故障专题、搜索、RSS、sitemap、固定订阅及每日更新页同步。37/37发布文件公开HTTPS 200且逐字节哈希匹配；总包与固定订阅均含20份，sitemap为265个不重复URL，265/265页面200、单H1、自canonical。线上390px与1366px无横向溢出或坏图。
+- 机场榜单与枫叶详情部署前后服务器文件哈希相同；17个公开入口14个200、3个403，无新商业字段原文。F190最终实际HTML独立审查PASS、问题清单为空。Search Console当期报告仍跳登录，新页收录、展示、点击及排名未知；拟12月10日和17日观察。
+
 ## 2026-12-02
 
 - 上线 [Clash Verge Rev Windows 启动报 `C:\Windows\Temp` 路径错误专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-temp-missing-startup/)，依据上游开放 #8796 与 Microsoft 临时路径文档；上游是单个用户报告，本站未复现，不称创建目录为通用修复。全文深修 [安装服务失败旧文](https://jiedianshouce.com/articles/clash-verge-rev-service-install-failed/)，清理错误归因与冲突FAQ，补官方 v2.5.7 有限范围修复历史。

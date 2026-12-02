@@ -7,6 +7,9 @@
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
 | 免费节点 | 今日免费节点、Clash/Mihomo 配置、历史测试 | [免费节点](https://jiedianshouce.com/free-nodes/) |
+| Clash Verge Rev 订阅写`ipv6:false`而DIRECT IPv6报`no route to host` | 对照订阅与运行配置、已解析地址后的DIRECT IPv6路由；一般DNS失败仍由旧页承接 | [IPv6配置覆盖专项](https://jiedianshouce.com/articles/clash-verge-rev-ipv6-false-overridden-direct-no-route/)；12月3日上线，上游#8816为单个开放报告，GSC当期索引与展示未知，拟12月10日、17日观察 |
+| 代理已连接但DNS解析失败 | 解析器、DoH、缓存、规则及系统网络分流；12月3日补“已解析但DIRECT IPv6无路由”出口 | [DNS解析故障总页](https://jiedianshouce.com/articles/proxy-dns-failure/)；保留URL、标题、H1和canonical，GSC当期逐查询状态未知 |
+| 2026-12-03 免费节点批次 | 20份公开配置的双出口短测、固定下载及已观察IPv4出口的两家地区来源证据；日期页不替代固定入口 | [12月3日测试记录](https://jiedianshouce.com/free-nodes/2026-12-03/)；GSC索引与展示未知 |
 | Clash Verge Rev Windows 启动报 `C:\Windows\Temp` 路径错误 | 启动阶段提示指定系统临时目录路径错误；不承接服务安装、TUN断网或任务栏唤醒 | [临时目录路径错误专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-temp-missing-startup/)；12月2日上线，上游#8796为单个开放报告，GSC索引与展示未知，拟12月9日、16日观察 |
 | Clash Verge Rev 安装服务失败 / `program not found` | 点击安装服务后的权限诊断、错误原文与服务/核心实际状态；启动阶段指定临时目录错误由专项承接 | [安装服务失败总页](https://jiedianshouce.com/articles/clash-verge-rev-service-install-failed/)；12月2日全文深修，主URL、标题、H1和canonical保持原样，GSC逐查询状态未知 |
 | 2026-12-02 免费节点批次 | 20份公开配置的双出口短测、固定下载和两家地区来源证据；日期页不替代固定入口 | [12月2日测试记录](https://jiedianshouce.com/free-nodes/2026-12-02/)；GSC索引与展示未知 |
