@@ -7,6 +7,8 @@
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
 | 免费节点 | 今日免费节点、Clash/Mihomo 配置、历史测试 | [免费节点](https://jiedianshouce.com/free-nodes/) |
+| Clash Verge Rev 启动报 `current-user file DACL is not protected` | 保存单实例记录时出现精确 DACL 权限错误；仅有 `another app instance is starting` 的已有实例唤起失败由旧文承接 | [DACL 启动错误专项](https://jiedianshouce.com/articles/clash-verge-rev-singleton-dacl-not-protected/)；12月5日上线，上游#8823为单用户报告、PR#8832尚未合并，GSC当期状态未知，拟12月12日、19日观察 |
+| 2026-12-05 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口两家地区来源证据；日期页不替代固定入口 | [12月5日测试记录](https://jiedianshouce.com/free-nodes/2026-12-05/)；GSC索引与展示未知 |
 | Clash Verge Rev 节点全超时、日志报 `couldn't find ip` | 节点服务器域名在运行配置 DNS 覆写后得不到 A 地址；一般网页域名解析失败仍由旧页承接，已解析后的 DIRECT IPv6 无路由由3日专项承接 | [节点域名DNS空结果专项](https://jiedianshouce.com/articles/clash-verge-rev-node-dns-couldnt-find-ip/)；12月4日上线，上游#8821为限定环境的开放报告，GSC当期状态未知，拟12月11日、18日观察 |
 | 2026-12-04 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口的两家地区来源证据；日期页不替代固定入口 | [12月4日测试记录](https://jiedianshouce.com/free-nodes/2026-12-04/)；GSC索引与展示未知 |
 | Clash Verge Rev 订阅写`ipv6:false`而DIRECT IPv6报`no route to host` | 对照订阅与运行配置、已解析地址后的DIRECT IPv6路由；一般DNS失败仍由旧页承接 | [IPv6配置覆盖专项](https://jiedianshouce.com/articles/clash-verge-rev-ipv6-false-overridden-direct-no-route/)；12月3日上线，上游#8816为单个开放报告，GSC当期索引与展示未知，拟12月10日、17日观察 |

@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-04**
+**2026-12-05**
 
-- 新增[Clash Verge Rev 节点域名DNS空结果排查](https://jiedianshouce.com/articles/clash-verge-rev-node-dns-couldnt-find-ip/)，深修[DNS解析故障总页](https://jiedianshouce.com/articles/proxy-dns-failure/)的节点服务器域名分流。
-- [12月4日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-04/)发布20份、覆盖10个已核验IPv4出口地区；两台不同公网出口的短时请求与固定下载达标，已观察IPv4出口由两家地区来源核验一致。部分IPv6出口地区未核验，上线前未再做节点复测，不能保证此刻可用。
-- 12月4日新页的 Google 收录与展示未知；机场榜单与枫叶商业展示保持原样。
+- 新增[Clash Verge Rev DACL 启动错误排查](https://jiedianshouce.com/articles/clash-verge-rev-singleton-dacl-not-protected/)，深修[已有实例唤起旧文](https://jiedianshouce.com/articles/clash-verge-rev-windows-another-instance-starting/)的精确报错分流。
+- [12月5日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-05/)发布20份、覆盖12个已核验IPv4出口地区；两台不同公网出口的短时请求与固定下载达标，已观察IPv4出口由两家地区来源核验一致。部分IPv6出口地区未核验，上线前未再做节点复测，不能保证此刻可用。
+- 12月5日新页的 Google 收录与展示未知；机场榜单与枫叶商业展示保持原样。
 - GitHub 只同步公开方法、数量、变更和验收规则，不存放节点配置、服务器地址、私人订阅或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
