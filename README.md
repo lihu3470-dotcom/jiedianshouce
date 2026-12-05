@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-05**
+**2026-12-06**
 
-- 新增[Clash Verge Rev DACL 启动错误排查](https://jiedianshouce.com/articles/clash-verge-rev-singleton-dacl-not-protected/)，深修[已有实例唤起旧文](https://jiedianshouce.com/articles/clash-verge-rev-windows-another-instance-starting/)的精确报错分流。
-- [12月5日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-05/)发布20份、覆盖12个已核验IPv4出口地区；两台不同公网出口的短时请求与固定下载达标，已观察IPv4出口由两家地区来源核验一致。部分IPv6出口地区未核验，上线前未再做节点复测，不能保证此刻可用。
-- 12月5日新页的 Google 收录与展示未知；机场榜单与枫叶商业展示保持原样。
+- 新增[v2rayN 自更新 403 专项](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)，深修[订阅更新错误指南](https://jiedianshouce.com/articles/subscription-update-errors/)的故障分流；上游案例的根因与修复结果未获公开验证。
+- [12月6日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-06/)发布20份，覆盖10个已核验IPv4出口地区、6个公开来源。双出口短时请求与固定下载达标，已观察IPv4出口由两家地区来源核验一致；部分IPv6出口地区未核验，上线前未重新测速，不能保证此刻可用。
+- 43个发布文件公开HTTPS逐字节匹配；sitemap修正后含272个正常页面。12月6日新页的 Google 收录与展示未知；机场榜单与枫叶商业展示保持原样。
 - GitHub 只同步公开方法、数量、变更和验收规则，不存放节点配置、服务器地址、私人订阅或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。

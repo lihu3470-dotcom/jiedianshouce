@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-06
+
+- 上线[v2rayN 8.0.x 自更新 403 专项](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)，依据上游 #10771 与官方版本记录，区分客户端自更新、订阅更新和 Core 启动；根因与维护者建议的结果没有公开验证。深修[订阅更新错误指南](https://jiedianshouce.com/articles/subscription-update-errors/)，保留原页面主意图并加入分流与回链。
+- [12月6日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-06/)上线20份、10个已核验 IPv4 出口地区、6个入选来源。13个公开源可读，跨899个可读取历史端点去重后得到1007个新候选；240份预筛、65份通过，47份双出口请求与固定下载达标，45份已观察IPv4出口经两家地区来源核验一致。北京时间01:10至01:15短测，01:16至01:17重核入选IPv4出口地区；不保证此刻可用，部分IPv6出口地区未核验。
+- 首页、免费节点总页与归档、文章库、专题、搜索、RSS、sitemap、固定订阅和每日记录同步。43/43文件公开HTTPS 200且逐字节哈希匹配；修正遗漏的11月27日两条旧URL后，272/272个sitemap页面200、单H1、自canonical。线上390px和1366px关键页面无横向溢出或坏图。
+- 机场榜单与枫叶详情部署前后服务器文件哈希相同；17个公开入口14个200、3个403，无可据以修改商业展示的新证据。F190实际HTML最终审查PASS、问题清单为空。Search Console当期报告跳登录，收录、展示、点击及排名未知；拟12月13日和20日核对。
+
 ## 2026-12-05
 
 - 上线[Clash Verge Rev DACL 启动错误专项](https://jiedianshouce.com/articles/clash-verge-rev-singleton-dacl-not-protected/)，依据上游开放 #8823 和尚未合并 PR #8832，按精确错误分流；本站未复现，不称稳定版已修复。深修[已有实例唤起旧文](https://jiedianshouce.com/articles/clash-verge-rev-windows-another-instance-starting/)，保留原主意图并加入 DACL 对照与回链。
