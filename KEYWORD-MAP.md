@@ -7,6 +7,9 @@
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
 | 免费节点 | 今日免费节点、Clash/Mihomo 配置、历史测试 | [免费节点](https://jiedianshouce.com/free-nodes/) |
+| v2rayN macOS 局域网订阅 `No route to host` | 私网订阅内容获取前的 DNS、路由与应用权限分流；订阅 HTTP 错误和连接后网页不通由原页承接 | [macOS 私网订阅专项](https://jiedianshouce.com/articles/v2rayn-macos-lan-subscription-no-route-to-host/)；12月7日上线，#10780根因未获上游确认，GSC当期状态未知 |
+| 代理显示已连接但网页打不开 | 普通网络、节点、浏览器代理路径与 DNS/单站范围四次对照；12月7日深修 | [连接故障检查表](https://jiedianshouce.com/articles/connection-checklist/)；原URL、标题、H1与canonical保留，GSC当期逐词状态未知 |
+| 2026-12-07 免费节点批次 | 20份公开配置的双出口短测、固定下载与入选IPv4出口的双来源地区记录；日期页不替代固定入口 | [12月7日测试记录](https://jiedianshouce.com/free-nodes/2026-12-07/)；GSC索引与展示未知 |
 | v2rayN 8.0.x 检查并更新报 `DownloadService ... 403, Forbidden` | 客户端自身更新失败；订阅链接更新与 Core 启动问题由各自主页面承接 | [v2rayN 自更新403专项](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)；12月6日上线，上游#10771根因和维护者建议的结果未公开验证，GSC当期状态未知，拟12月13日、20日观察 |
 | 订阅更新 HTTP 401/403 与配置格式错误 | 订阅获取、认证和配置解析；12月6日补客户端自身更新403的分流 | [订阅更新错误指南](https://jiedianshouce.com/articles/subscription-update-errors/)；保留原URL、标题、H1、canonical，GSC当期逐查询状态未知 |
 | 2026-12-06 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口两家地区来源证据；日期页不替代固定入口 | [12月6日测试记录](https://jiedianshouce.com/free-nodes/2026-12-06/)；GSC索引与展示未知 |

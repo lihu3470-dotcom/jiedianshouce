@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-07
+
+- 上线 [v2rayN macOS 局域网订阅 No route to host 专项](https://jiedianshouce.com/articles/v2rayn-macos-lan-subscription-no-route-to-host/)，依据上游 #10780、Apple 本地网络用途说明与官方打包脚本；上游报告为单用户案例，权限根因未获确认。深修 [连接成功却打不开网页检查表](https://jiedianshouce.com/articles/connection-checklist/)，加入四次对照、脱敏记录和订阅获取失败分流。
+- [12月7日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-07/)上线20份，覆盖6个已核验 IPv4 出口地区、8个公开来源。13个来源可读，跨919个历史端点去重得1130个新候选；240份真实代理预筛、79份通过，43份双出口请求与固定下载达标。从中选20份，其18个不同的已观察 IPv4 出口经两家地区来源一致核验。北京时间02:08至02:14短测、02:17重核地区；上线前未重新测速，不保证此刻可用，IPv6地区未核验。
+- 首页、节点总页与归档、文章库、故障专题、搜索、RSS、sitemap、固定订阅和每日记录同步。43/43个发布文件公开HTTPS 200且逐字节哈希匹配；275/275个sitemap页面200、单H1、自canonical，补回11月26日至28日六个仍有效的旧日期页并保留原lastmod。线上390px与1366px关键页面无横向溢出或坏图。
+- 机场榜单与枫叶详情部署前后服务器文件哈希相同；17个公开入口为14个200、3个403，无可据以修改商业展示的新证据。F190对实际三份HTML最终审查PASS、问题清单为空。Search Console当期报表跳登录，索引、展示、点击及排名未知；拟12月14日、21日核对。
+
 ## 2026-12-06
 
 - 上线[v2rayN 8.0.x 自更新 403 专项](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)，依据上游 #10771 与官方版本记录，区分客户端自更新、订阅更新和 Core 启动；根因与维护者建议的结果没有公开验证。深修[订阅更新错误指南](https://jiedianshouce.com/articles/subscription-update-errors/)，保留原页面主意图并加入分流与回链。
