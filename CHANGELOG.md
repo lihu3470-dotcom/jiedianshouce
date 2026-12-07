@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-08
+
+- 上线 [Clash Verge Rev 订阅流量显示 0.00B 专项](https://jiedianshouce.com/articles/clash-verge-rev-subscription-usage-zero-decimal-header/)，依据上游 #8850、固定提交的解析源码与公开 Release；问题单是单用户报告，开发分支有修订不等于正式版已修复。深修 [订阅导入指南](https://jiedianshouce.com/articles/clash-v2rayn-subscription-import/)，增加显示归零与真正导入失败的对照、响应头核对及脱敏步骤。
+- [12月8日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-08/)上线20份，覆盖15个已核验IPv4出口地区、9个公开来源。13个来源可读，跨939个历史端点去重得1213个新候选；240份预筛、79份通过，52份双出口请求与固定下载达标，51份通过两家地区来源核验。入选20份共400次HTTPS请求，397次成功，40次固定下载成功。北京时间01:38至01:45短测、01:48至01:49核验地区；未重跑代理测试，不保证此刻持续可用，IPv6地区未核验。
+- 首页、节点总页与归档、文章库、故障专题、搜索、RSS、sitemap、固定订阅和每日记录同步；节点选择弹窗改为当日20份并修复手机端边距。43个发布文件公开HTTPS 200且逐字节匹配。部署后4篇HTML曾被服务器上另一个旧SEO脚本改写，插入未经验证的“真实客户端复现”断言；已恢复审核版本并复核4/4公开字节哈希。278/278个sitemap页面200、单H1、自canonical，补回11月26日至29日八个仍有效旧日期页并保留原lastmod。390px与1366px关键页面无横向溢出或坏图。
+- 机场榜单与枫叶详情部署前后服务器文件哈希相同；准备时17个公开入口14个200、3个403，无可据以修改商业展示的新证据。F190对实际内容审查PASS，无必修项。Search Console当期查询、页面、索引及展示未知；拟12月15日、22日核对。
+
 ## 2026-12-07
 
 - 上线 [v2rayN macOS 局域网订阅 No route to host 专项](https://jiedianshouce.com/articles/v2rayn-macos-lan-subscription-no-route-to-host/)，依据上游 #10780、Apple 本地网络用途说明与官方打包脚本；上游报告为单用户案例，权限根因未获确认。深修 [连接成功却打不开网页检查表](https://jiedianshouce.com/articles/connection-checklist/)，加入四次对照、脱敏记录和订阅获取失败分流。

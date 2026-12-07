@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-07**
+**2026-12-08**
 
-- 新增 [v2rayN macOS 局域网订阅 No route to host 专项](https://jiedianshouce.com/articles/v2rayn-macos-lan-subscription-no-route-to-host/)，深修 [连接故障检查表](https://jiedianshouce.com/articles/connection-checklist/)；上游单用户报告的根因仍未确认。
-- [12月7日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-07/)发布20份，覆盖6个已核验IPv4出口地区、8个公开来源。双出口短测不保证此刻可用。
-- 43个发布文件公开HTTPS哈希匹配；sitemap含275个正常页面。Search Console当期索引与展示未知；机场榜单与枫叶商业展示保持原样。
+- 新增 [Clash Verge Rev 订阅流量显示 0.00B 专项](https://jiedianshouce.com/articles/clash-verge-rev-subscription-usage-zero-decimal-header/)，深修 [订阅导入指南](https://jiedianshouce.com/articles/clash-v2rayn-subscription-import/)；上游问题为单用户报告，不声称正式版已修复。
+- [12月8日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-08/)发布20份，覆盖15个已核验IPv4出口地区、9个公开来源。双出口短测不保证此刻可用。
+- 43个发布文件最终公开HTTPS哈希匹配；sitemap含278个正常页面。Search Console当期索引与展示未知；机场榜单与枫叶商业展示保持原样。
 - GitHub只同步公开方法、数量、变更与验收规则，不存放节点配置、服务器地址、私人订阅或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。

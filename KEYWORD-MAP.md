@@ -7,6 +7,9 @@
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
 | 免费节点 | 今日免费节点、Clash/Mihomo 配置、历史测试 | [免费节点](https://jiedianshouce.com/free-nodes/) |
+| Clash Verge Rev 订阅卡片已用流量显示 0.00B、节点可连接 | 订阅响应头小数元数据与客户端显示异常的分流；实际获取、解析、连接失败分别走原有页面 | [0.00B 显示专项](https://jiedianshouce.com/articles/clash-verge-rev-subscription-usage-zero-decimal-header/)；12月8日上线，#8850为单用户报告，正式版修复状态与GSC当期状态未知 |
+| Clash / v2rayN 订阅导入失败 | HTTP获取、配置解析、节点为空及显示问题分流；12月8日补流量卡片归零对照 | [订阅导入指南](https://jiedianshouce.com/articles/clash-v2rayn-subscription-import/)；保留原URL、标题、H1和canonical，GSC逐查询状态未知 |
+| 2026-12-08 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口双来源地区证据；日期页不替代总入口 | [12月8日测试记录](https://jiedianshouce.com/free-nodes/2026-12-08/)；索引与展示未知 |
 | v2rayN macOS 局域网订阅 `No route to host` | 私网订阅内容获取前的 DNS、路由与应用权限分流；订阅 HTTP 错误和连接后网页不通由原页承接 | [macOS 私网订阅专项](https://jiedianshouce.com/articles/v2rayn-macos-lan-subscription-no-route-to-host/)；12月7日上线，#10780根因未获上游确认，GSC当期状态未知 |
 | 代理显示已连接但网页打不开 | 普通网络、节点、浏览器代理路径与 DNS/单站范围四次对照；12月7日深修 | [连接故障检查表](https://jiedianshouce.com/articles/connection-checklist/)；原URL、标题、H1与canonical保留，GSC当期逐词状态未知 |
 | 2026-12-07 免费节点批次 | 20份公开配置的双出口短测、固定下载与入选IPv4出口的双来源地区记录；日期页不替代固定入口 | [12月7日测试记录](https://jiedianshouce.com/free-nodes/2026-12-07/)；GSC索引与展示未知 |
