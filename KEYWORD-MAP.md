@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev Windows 校园网拨号后 TUN Fake-IP 选到拨号接口、HTTPS 超时 | 保留系统代理和应用代理关闭的同机对照；一般 TUN 故障由总页承接 | [校园网拨号 TUN 路由专项](https://jiedianshouce.com/articles/clash-verge-rev-campus-dialup-tun-fake-ip-route/)；12月9日上线，#8856仅单用户报告、根因未确认；GSC当期状态未知 |
+| Clash Verge Rev TUN 无法上网总排查 | 权限、虚拟接口、实际选路、DNS 与真实 HTTPS 分流；12月9日修正“关TUN恢复=节点可用”等过度结论 | [TUN 无法上网总页](https://jiedianshouce.com/articles/clash-verge-rev-tun-not-working/)；已上线，保留原URL、标题、H1、canonical |
+| 2026-12-09 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口双来源地区证据；日期页不替代总入口 | [12月9日测试记录](https://jiedianshouce.com/free-nodes/2026-12-09/)；已上线，索引与展示未知 |
 | 免费节点 | 今日免费节点、Clash/Mihomo 配置、历史测试 | [免费节点](https://jiedianshouce.com/free-nodes/) |
 | Clash Verge Rev 订阅卡片已用流量显示 0.00B、节点可连接 | 订阅响应头小数元数据与客户端显示异常的分流；实际获取、解析、连接失败分别走原有页面 | [0.00B 显示专项](https://jiedianshouce.com/articles/clash-verge-rev-subscription-usage-zero-decimal-header/)；12月8日上线，#8850为单用户报告，正式版修复状态与GSC当期状态未知 |
 | Clash / v2rayN 订阅导入失败 | HTTP获取、配置解析、节点为空及显示问题分流；12月8日补流量卡片归零对照 | [订阅导入指南](https://jiedianshouce.com/articles/clash-v2rayn-subscription-import/)；保留原URL、标题、H1和canonical，GSC逐查询状态未知 |
