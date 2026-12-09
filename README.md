@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-09**
+**2026-12-10**
 
-- 新增 [校园网拨号 TUN Fake-IP 路由专项](https://jiedianshouce.com/articles/clash-verge-rev-campus-dialup-tun-fake-ip-route/)，深修 [TUN 无法上网总排查](https://jiedianshouce.com/articles/clash-verge-rev-tun-not-working/)；上游单例根因未确认。
-- [12月9日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-09/)发布20份，覆盖14个已观察IPv4出口地区、9个公开来源。双出口短测不保证此刻可用。
-- 43个发布文件公开HTTPS哈希匹配；sitemap含281个正常页面。Search Console当期索引与展示未知；机场榜单与枫叶商业展示保持原样。
+- 新增 [Clash Verge Rev 节点测速 Timeout 与控制器错误专项](https://jiedianshouce.com/articles/clash-verge-rev-node-delay-timeout-controller-error/)，深修 [免费节点失效指南](https://jiedianshouce.com/articles/free-node-not-working/)；限定上游案例不代表所有 Timeout。
+- [12月10日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-10/)发布20份，覆盖15个已观察IPv4出口地区、8个公开来源。双出口短测不保证此刻可用。
+- 43个发布文件公开HTTPS哈希匹配，sitemap含285个正常页面。Search Console当期索引与展示未知；机场榜单与枫叶商业展示保持原样。
 - GitHub只同步公开方法、数量、变更与验收规则，不存放节点配置、服务器地址、私人订阅或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。

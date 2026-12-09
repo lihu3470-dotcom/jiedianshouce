@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-10
+
+- 上线 [Clash Verge Rev 节点测速 Timeout 与控制器错误专项](https://jiedianshouce.com/articles/clash-verge-rev-node-delay-timeout-controller-error/)，深修 [免费节点失效指南](https://jiedianshouce.com/articles/free-node-not-working/)；上游 #8828 为限定复现，两份修复 PR 在准备时仍开放，不能推断所有 Timeout 都是控制器404。
+- [12月10日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-10/)上线20份，覆盖15个已核验IPv4出口地区、8个入选公开来源。13个公开来源可读，跨979个历史端点去重得1192个新候选；240份预筛、97份通过，64份双端请求及固定下载达标，56份通过已观察IPv4地区筛查。入选20份共399/400次HTTPS请求成功、40/40次262144字节固定下载成功。北京时间01:13:31至01:23:00短测、01:25:10至01:25:37核验地区；按用户此前要求发布前未重新测速，不保证发布时或持续可用，IPv6地区未核验。
+- 首页、免费节点总页与归档、文章库、故障专题、搜索、RSS、sitemap、固定订阅及每日记录同步。F190最终审查PASS、0问题。43/43个文件公开HTTPS 200且逐字节哈希匹配，285/285个sitemap页面200、单H1、自canonical；390px和1366px关键页无溢出或坏图，手机节点选择弹窗与站内搜索正常。
+- 机场榜单与枫叶详情部署前后服务器哈希未变；准备时17个公开入口14个200、3个403，商业字段无新原文。Search Console当前查询、页面、索引和展示未知；拟12月17日、24日观察。枫叶推广卡片继续搁置。
+
 ## 2026-12-09
 
 - 上线 [Clash Verge Rev 校园网拨号 TUN Fake-IP 路由专项](https://jiedianshouce.com/articles/clash-verge-rev-campus-dialup-tun-fake-ip-route/)；上游 #8856 是单用户报告，根因未确认。深修 [TUN 无法上网总排查](https://jiedianshouce.com/articles/clash-verge-rev-tun-not-working/)，修正直连恢复、默认路由与节点有效之间的过度归因。

@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev 节点测速显示 Timeout，但控制器返回 404 | 先查当前活动配置与本地控制器，再以真实 HTTPS 代理请求判断远端；与一般免费节点失效页分开 | [控制器错误与真实超时专项](https://jiedianshouce.com/articles/clash-verge-rev-node-delay-timeout-controller-error/)；12月10日上线，#8828为限定复现，PR未合并，索引与展示未知 |
+| 免费节点失效总排查 | 来源、格式、控制器错误、真实请求和系统接管分流；10日已深修旧文 | [免费节点不能用](https://jiedianshouce.com/articles/free-node-not-working/)；保持原URL、标题、H1与canonical，GSC逐查询状态未知 |
+| 2026-12-10 免费节点批次 | 20份公开配置的双出口短测、固定下载和已观察IPv4出口地区证据，日期页不替代总入口 | [12月10日上线](https://jiedianshouce.com/free-nodes/2026-12-10/)；已上线，索引与展示未知 |
 | Clash Verge Rev Windows 校园网拨号后 TUN Fake-IP 选到拨号接口、HTTPS 超时 | 保留系统代理和应用代理关闭的同机对照；一般 TUN 故障由总页承接 | [校园网拨号 TUN 路由专项](https://jiedianshouce.com/articles/clash-verge-rev-campus-dialup-tun-fake-ip-route/)；12月9日上线，#8856仅单用户报告、根因未确认；GSC当期状态未知 |
 | Clash Verge Rev TUN 无法上网总排查 | 权限、虚拟接口、实际选路、DNS 与真实 HTTPS 分流；12月9日修正“关TUN恢复=节点可用”等过度结论 | [TUN 无法上网总页](https://jiedianshouce.com/articles/clash-verge-rev-tun-not-working/)；已上线，保留原URL、标题、H1、canonical |
 | 2026-12-09 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口双来源地区证据；日期页不替代总入口 | [12月9日测试记录](https://jiedianshouce.com/free-nodes/2026-12-09/)；已上线，索引与展示未知 |
