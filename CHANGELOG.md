@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-11
+
+- 上线 [v2rayN Geo 更新提示成功但文件未变专项](https://jiedianshouce.com/articles/v2rayn-geo-update-success-file-unchanged/)，深修 [geosite.dat 缺失或 EOF 指南](https://jiedianshouce.com/articles/v2rayn-geosite-dat-missing/)；上游 #10808 为限定报告，总体成功提示不能代替逐文件核对。
+- [12月11日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-11/)上线20份，覆盖12个已核验IPv4出口地区、7个入选公开来源。13个来源可读，跨999个历史端点去重得1083个新候选；240份预筛、77份通过，57份双端请求及固定下载达标，56份通过IPv4地区筛查。入选20份共399/400次HTTPS请求成功、40/40次262144字节固定下载成功。北京时间01:35:49–01:40:59短测、01:43:09–01:43:37重核地区；发布前未重新测速，不保证发布时或长期可用，IPv6地区未核验。
+- 首页、免费节点总页与归档、文章库、故障专题、搜索、RSS、sitemap、固定订阅和每日记录同步。F190最终审查PASS、0问题；43/43发布文件公开HTTPS 200且逐字节哈希匹配，287/287个sitemap页面200、单H1、自canonical。390px与1366px关键页无横向溢出或坏图，手机节点选择窗口和站内搜索正常。
+- 机场榜单与枫叶详情部署前后服务器哈希未变；准备时17个公开入口14个200、3个403，商业字段无新原文。Search Console本期索引、查询与展示未知；拟12月18日和25日观察。
+
 ## 2026-12-10
 
 - 上线 [Clash Verge Rev 节点测速 Timeout 与控制器错误专项](https://jiedianshouce.com/articles/clash-verge-rev-node-delay-timeout-controller-error/)，深修 [免费节点失效指南](https://jiedianshouce.com/articles/free-node-not-working/)；上游 #8828 为限定复现，两份修复 PR 在准备时仍开放，不能推断所有 Timeout 都是控制器404。

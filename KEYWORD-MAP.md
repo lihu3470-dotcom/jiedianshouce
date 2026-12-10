@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| v2rayN Geo 更新提示成功但 geosite.dat 未变 | 核对逐项下载日志、实际路径、文件哈希和 Core 加载；与缺失或 EOF 启动故障分开 | [Geo 更新核对专项](https://jiedianshouce.com/articles/v2rayn-geo-update-success-file-unchanged/)；12月11日上线，#10808为单用户报告，GSC索引与展示未知，拟12月18日、25日观察 |
+| v2rayN 启动时 geosite.dat 缺失或 EOF | 按首条 Core 错误、加载路径和规则引用排查；更新提示成功但文件未变由专项承接 | [Geo 文件缺失或损坏排查](https://jiedianshouce.com/articles/v2rayn-geosite-dat-missing/)；12月11日深修，原URL、标题、H1与canonical保留 |
+| 2026-12-11 免费节点批次 | 20份公开配置的双出口短测、固定下载和已观察IPv4出口地区证据；日期页不替代总入口 | [12月11日上线](https://jiedianshouce.com/free-nodes/2026-12-11/)；GSC索引与展示未知 |
 | Clash Verge Rev 节点测速显示 Timeout，但控制器返回 404 | 先查当前活动配置与本地控制器，再以真实 HTTPS 代理请求判断远端；与一般免费节点失效页分开 | [控制器错误与真实超时专项](https://jiedianshouce.com/articles/clash-verge-rev-node-delay-timeout-controller-error/)；12月10日上线，#8828为限定复现，PR未合并，索引与展示未知 |
 | 免费节点失效总排查 | 来源、格式、控制器错误、真实请求和系统接管分流；10日已深修旧文 | [免费节点不能用](https://jiedianshouce.com/articles/free-node-not-working/)；保持原URL、标题、H1与canonical，GSC逐查询状态未知 |
 | 2026-12-10 免费节点批次 | 20份公开配置的双出口短测、固定下载和已观察IPv4出口地区证据，日期页不替代总入口 | [12月10日上线](https://jiedianshouce.com/free-nodes/2026-12-10/)；已上线，索引与展示未知 |
