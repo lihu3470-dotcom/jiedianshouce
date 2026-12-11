@@ -6,6 +6,8 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| v2rayN 更新全部订阅报“未设置有效的订阅”，更新当前成功 | 核对订阅分组类型与筛选、区分下载前提示和HTTP或解析错误 | [更新全部订阅故障专项](https://jiedianshouce.com/articles/v2rayn-update-all-no-valid-subscription/)；12月12日上线，#10822为单用户报告，GSC索引与展示未知，拟12月19日、26日观察 |
+| 2026-12-12 免费节点批次 | 20份公开配置的双出口短测、固定下载和已观察IPv4出口地区证据；日期页不替代总入口 | [12月12日上线](https://jiedianshouce.com/free-nodes/2026-12-12/)；GSC索引与展示未知 |
 | v2rayN Geo 更新提示成功但 geosite.dat 未变 | 核对逐项下载日志、实际路径、文件哈希和 Core 加载；与缺失或 EOF 启动故障分开 | [Geo 更新核对专项](https://jiedianshouce.com/articles/v2rayn-geo-update-success-file-unchanged/)；12月11日上线，#10808为单用户报告，GSC索引与展示未知，拟12月18日、25日观察 |
 | v2rayN 启动时 geosite.dat 缺失或 EOF | 按首条 Core 错误、加载路径和规则引用排查；更新提示成功但文件未变由专项承接 | [Geo 文件缺失或损坏排查](https://jiedianshouce.com/articles/v2rayn-geosite-dat-missing/)；12月11日深修，原URL、标题、H1与canonical保留 |
 | 2026-12-11 免费节点批次 | 20份公开配置的双出口短测、固定下载和已观察IPv4出口地区证据；日期页不替代总入口 | [12月11日上线](https://jiedianshouce.com/free-nodes/2026-12-11/)；GSC索引与展示未知 |
@@ -23,7 +25,7 @@
 | 代理显示已连接但网页打不开 | 普通网络、节点、浏览器代理路径与 DNS/单站范围四次对照；12月7日深修 | [连接故障检查表](https://jiedianshouce.com/articles/connection-checklist/)；原URL、标题、H1与canonical保留，GSC当期逐词状态未知 |
 | 2026-12-07 免费节点批次 | 20份公开配置的双出口短测、固定下载与入选IPv4出口的双来源地区记录；日期页不替代固定入口 | [12月7日测试记录](https://jiedianshouce.com/free-nodes/2026-12-07/)；GSC索引与展示未知 |
 | v2rayN 8.0.x 检查并更新报 `DownloadService ... 403, Forbidden` | 客户端自身更新失败；订阅链接更新与 Core 启动问题由各自主页面承接 | [v2rayN 自更新403专项](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)；12月6日上线，上游#10771根因和维护者建议的结果未公开验证，GSC当期状态未知，拟12月13日、20日观察 |
-| 订阅更新 HTTP 401/403 与配置格式错误 | 订阅获取、认证和配置解析；12月6日补客户端自身更新403的分流 | [订阅更新错误指南](https://jiedianshouce.com/articles/subscription-update-errors/)；保留原URL、标题、H1、canonical，GSC当期逐查询状态未知 |
+| 订阅更新 HTTP 401/403 与配置格式错误 | 订阅分组筛选、HTTP获取、认证和配置解析；12月12日补“全部失败、当前成功”分流 | [订阅更新错误指南](https://jiedianshouce.com/articles/subscription-update-errors/)；保留原URL、标题、H1、canonical，GSC当期逐查询状态未知 |
 | 2026-12-06 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口两家地区来源证据；日期页不替代固定入口 | [12月6日测试记录](https://jiedianshouce.com/free-nodes/2026-12-06/)；GSC索引与展示未知 |
 | Clash Verge Rev 启动报 `current-user file DACL is not protected` | 保存单实例记录时出现精确 DACL 权限错误；仅有 `another app instance is starting` 的已有实例唤起失败由旧文承接 | [DACL 启动错误专项](https://jiedianshouce.com/articles/clash-verge-rev-singleton-dacl-not-protected/)；12月5日上线，上游#8823为单用户报告、PR#8832尚未合并，GSC当期状态未知，拟12月12日、19日观察 |
 | 2026-12-05 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口两家地区来源证据；日期页不替代固定入口 | [12月5日测试记录](https://jiedianshouce.com/free-nodes/2026-12-05/)；GSC索引与展示未知 |

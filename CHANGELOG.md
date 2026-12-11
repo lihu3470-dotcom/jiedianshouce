@@ -2,6 +2,13 @@
 
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
+## 2026-12-12
+
+- 上线 [v2rayN 更新全部订阅报无有效订阅专项](https://jiedianshouce.com/articles/v2rayn-update-all-no-valid-subscription/)，深修 [订阅更新失败总指南](https://jiedianshouce.com/articles/subscription-update-errors/)；上游 #10822 是单用户报告，8.0.4 标签源码支持提示触发位置，尚不能确认个案最终根因或版本影响范围。
+- [12月12日免费节点批次](https://jiedianshouce.com/free-nodes/2026-12-12/)上线20份，覆盖11个已核验IPv4出口地区、8个入选公开来源。12个公开源可读，跨1019个历史端点去重得880个新候选；240份预筛、86份通过，67份双端请求及固定下载达标，59份通过首轮IPv4地区筛查。入选20份共397/400次HTTPS请求成功、40/40次262144字节固定下载成功。北京时间01:00:47–01:05:40短测、01:07:59–01:08:26重核地区；发布前未重新测速，不保证发布时或长期可用，IPv6地区未核验。
+- 首页、免费节点总页与归档、文章库、故障专题、搜索、RSS、sitemap、固定订阅和每日记录同步。F190最终审查PASS、0问题；43/43发布文件公开HTTPS 200且逐字节哈希匹配，288/288个sitemap页面200、单H1、自canonical。390px与1366px关键页无溢出或坏图。
+- 机场榜单与枫叶详情部署前后服务器哈希未变；准备时17个公开入口14个200、3个403，商业字段无新原文。Search Console本期索引、查询与展示未知；拟12月19日和26日观察。
+
 ## 2026-12-11
 
 - 上线 [v2rayN Geo 更新提示成功但文件未变专项](https://jiedianshouce.com/articles/v2rayn-geo-update-success-file-unchanged/)，深修 [geosite.dat 缺失或 EOF 指南](https://jiedianshouce.com/articles/v2rayn-geosite-dat-missing/)；上游 #10808 为限定报告，总体成功提示不能代替逐文件核对。
