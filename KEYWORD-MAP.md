@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| v2rayN Desktop UWP 回环菜单没反应、EnableLoopback.exe 找不到 | 8.0.3 安装包缺工具与实际路径排查；区分 8.0.5 标签源码和 Windows 安装包；与局域网共享代理故障分流 | [UWP 回环工具缺失专项](https://jiedianshouce.com/articles/v2rayn-uwp-loopback-tool-missing/)；12月15日上线，GSC索引与展示未知，拟12月22日、29日观察 |
+| v2rayN 局域网共享代理连不上 | 手机或另一设备访问电脑代理的监听、端口协议、子网、路由和真实请求；15日深修，UWP本机问题由专项承接 | [局域网共享代理指南](https://jiedianshouce.com/articles/v2rayn-lan-access/)；保留原URL和canonical，GSC逐查询数据未知 |
+| 2026-12-15 免费节点批次 | 20份新配置双出口短测、固定下载和已观察IPv4出口地区证据；日期页不替代总入口，13日备稿未上线 | [12月15日上线](https://jiedianshouce.com/free-nodes/2026-12-15/)；GSC索引与展示未知 |
 | v2rayN 更新全部订阅报“未设置有效的订阅”，更新当前成功 | 核对订阅分组类型与筛选、区分下载前提示和HTTP或解析错误 | [更新全部订阅故障专项](https://jiedianshouce.com/articles/v2rayn-update-all-no-valid-subscription/)；12月12日上线，#10822为单用户报告，GSC索引与展示未知，拟12月19日、26日观察 |
 | 2026-12-12 免费节点批次 | 20份公开配置的双出口短测、固定下载和已观察IPv4出口地区证据；日期页不替代总入口 | [12月12日上线](https://jiedianshouce.com/free-nodes/2026-12-12/)；GSC索引与展示未知 |
 | v2rayN Geo 更新提示成功但 geosite.dat 未变 | 核对逐项下载日志、实际路径、文件哈希和 Core 加载；与缺失或 EOF 启动故障分开 | [Geo 更新核对专项](https://jiedianshouce.com/articles/v2rayn-geo-update-success-file-unchanged/)；12月11日上线，#10808为单用户报告，GSC索引与展示未知，拟12月18日、25日观察 |

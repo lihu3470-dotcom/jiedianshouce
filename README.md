@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-12**
+**2026-12-15**
 
-- 新增 [v2rayN 更新全部订阅报无有效订阅专项](https://jiedianshouce.com/articles/v2rayn-update-all-no-valid-subscription/)，深修 [订阅更新错误指南](https://jiedianshouce.com/articles/subscription-update-errors/)；上游个案尚无确认根因。
-- [12月12日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-12/)发布20份，覆盖11个已核对的IPv4出口地区、8个公开来源。双出口短测不保证此刻可用。
-- 43/43个发布文件公开HTTPS哈希匹配，sitemap含288个正常页面。Search Console本期索引与展示未知；机场榜单与枫叶商业展示保持原样。
+- 新增 [v2rayN UWP 回环工具缺失专项](https://jiedianshouce.com/articles/v2rayn-uwp-loopback-tool-missing/)，深修 [局域网共享代理指南](https://jiedianshouce.com/articles/v2rayn-lan-access/)；区分 8.0.5 标签源码与实际 Windows 安装包。
+- [12月15日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-15/)发布20份，覆盖15个已核对的IPv4出口地区、9个公开来源。双出口短测不保证此刻可用。13日备稿未上线，14日未更新。
+- 43/43个发布文件公开HTTPS哈希匹配，sitemap含291个正常页面。Search Console本期索引与展示未知；机场榜单与枫叶商业展示保持原样。
 - GitHub只同步公开方法、数量、变更与验收规则，不存放节点配置、服务器地址、私人订阅或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
