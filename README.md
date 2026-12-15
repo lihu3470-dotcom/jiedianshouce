@@ -6,12 +6,12 @@
 
 ## 最新更新
 
-**2026-12-15**
+**2026-12-16**
 
-- 新增 [v2rayN UWP 回环工具缺失专项](https://jiedianshouce.com/articles/v2rayn-uwp-loopback-tool-missing/)，深修 [局域网共享代理指南](https://jiedianshouce.com/articles/v2rayn-lan-access/)；区分 8.0.5 标签源码与实际 Windows 安装包。
-- [12月15日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-15/)发布20份，覆盖15个已核对的IPv4出口地区、9个公开来源。双出口短测不保证此刻可用。13日备稿未上线，14日未更新。
-- 43/43个发布文件公开HTTPS哈希匹配，sitemap含291个正常页面。Search Console本期索引与展示未知；机场榜单与枫叶商业展示保持原样。
-- GitHub只同步公开方法、数量、变更与验收规则，不存放节点配置、服务器地址、私人订阅或未脱敏日志。
+- 新增 [v2rayN 更新提示成功但重启仍旧版](https://jiedianshouce.com/articles/v2rayn-update-success-version-unchanged/)，深修 [客户端自更新 403 指南](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)；上游 #10856 为单用户报告，PR #10855 已关闭且未合并。
+- [12月16日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-16/)上线20份、19个已核验 IPv4 出口地区、7个公开来源。双出口短测不保证此刻可用。
+- 机场榜单与枫叶商业展示保持原样；Search Console 本期索引和查询数据未取得。
+- GitHub 仅同步公开方法、数量和验收记录，不存放节点配置、服务器地址或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
 每日发布前后的强制检查见 [每日发布一致性清单](docs/DAILY-PUBLISH-CHECKLIST.md)。
