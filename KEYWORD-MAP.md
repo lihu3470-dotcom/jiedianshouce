@@ -6,7 +6,7 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
-| v2rayN Desktop 更新提示成功但重启仍为 8.0.4 | 下载完成提示、实际 exe 路径与文件覆盖失败分流；#10856 单用户报告，PR #10855 未合并 | [版本未变专项](https://jiedianshouce.com/articles/v2rayn-update-success-version-unchanged/)；12月16日上线，GSC索引与展示未知，拟12月23日、30日观察 |
+| v2rayN Desktop 更新提示成功但重启仍为 8.0.4 | 下载完成提示、实际 exe 路径与文件覆盖失败分流；#10856 单用户报告，PR #10855 未合并；英文同意图由同 slug 语言页承接 | [中文版本未变专项](https://jiedianshouce.com/articles/v2rayn-update-success-version-unchanged/)及[英文同题页](https://jiedianshouce.com/en/articles/v2rayn-update-success-version-unchanged/)；12月16日补齐双语互指，GSC新文索引与展示未知，拟12月23日、30日观察 |
 | v2rayN 客户端自更新下载报 403 | HTTP 下载阶段的状态、具体官方发布文件对照；与下载成功后版本未变分流 | [自更新403指南](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)；12月16日深修，原URL/标题/H1/canonical保持，GSC逐查询数据未知 |
 | 2026-12-16 免费节点批次 | 20份公开配置双出口短测、固定下载和已观察IPv4出口地区核验；日期页不替代总入口 | [12月16日上线](https://jiedianshouce.com/free-nodes/2026-12-16/)；GSC索引与展示未知 |
 | v2rayN Desktop UWP 回环菜单没反应、EnableLoopback.exe 找不到 | 8.0.3 安装包缺工具与实际路径排查；区分 8.0.5 标签源码和 Windows 安装包；与局域网共享代理故障分流 | [UWP 回环工具缺失专项](https://jiedianshouce.com/articles/v2rayn-uwp-loopback-tool-missing/)；12月15日上线，GSC索引与展示未知，拟12月22日、29日观察 |

@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-16 SEO 规范补齐
+
+- 按用户提供的 SEO 内容维护规范，为当日 [v2rayN 更新成功仍旧版](https://jiedianshouce.com/articles/v2rayn-update-success-version-unchanged/) 补齐 [英文同题页](https://jiedianshouce.com/en/articles/v2rayn-update-success-version-unchanged/)；两页同 slug，双语与 x-default 互指，来源和适用范围按上游单用户报告表述。英文页实际补齐于北京时间 12 月 16 日下午，不追溯为原批次已完成。
+- 新文接入中英故障索引、客户端工具页及中文相邻旧文。修正服务器 sitemap 生成脚本，永久排除 `/free-nodes/YYYY-MM-DD/` 日期归档，保留归档页可访问。同步每日发布清单。
+- 两页 SEO 检查 PASS、hreflang 巡检无重复或错配；线上 8 个关键入口 HTTP 200、各一个 H1；sitemap 278 条且免费节点日期页为 0。IndexNow 定向提交 8 个页面，4 个接口返回 200。
+- 服务器 GSC 服务账号文件可读取历史效果数据，12 月 16 日缓存的 28 日窗口最多覆盖到 12 月 15 日；尚无这篇新文的收录和表现结论。索引编制现值未核对，不能由 sitemap 推断。
+
 本文件记录节点手册的实质内容更新。搜索排名变化、尚未完成的准备稿和没有证据支持的计划不写入更新记录。
 
 ## 2026-12-16
