@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-17
+
+- 上线 [v2rayN 中文 PPPoE 系统代理直连排查](https://jiedianshouce.com/articles/v2rayn-chinese-pppoe-system-proxy-direct/)与[英文同题页](https://jiedianshouce.com/en/articles/v2rayn-chinese-pppoe-system-proxy-direct/)，深修[连接成功但打不开网页](https://jiedianshouce.com/articles/v2rayn-connected-but-no-internet/)：补分层表、中文拨号分支和 FAQ 事实边界。#10836 为上游单设备报告，不推断所有版本已修复。
+- [17日免费节点](https://jiedianshouce.com/free-nodes/2026-12-17/)上线20份，15个已核验 IPv4 出口地区、8个入选公开来源。13个源可读；跨1759个历史及已测端点去重后842个新候选，240份真实代理预筛、100份通过，86份双端请求和固定下载达标，83份通过首次地区核验。入选20份共399/400次 HTTPS 请求成功、40/40次262144字节固定下载成功；北京时间00:31:55–00:39:08首次短测，00:41:55–00:42:28核对入选出口地区。未重复代理复测，不保证此刻或长期可用。
+- 中英故障索引、工具页、中文相邻文章、首页、文章库、节点入口、归档、RSS、搜索和每日记录同步。F190最终实际稿审查PASS、无必修项；48/48发布文件线上HTTPS 200且哈希一致，281/281个sitemap页面200、单H1、自canonical，390px及1366px共30组预览检查通过。17日免费节点日期归档不在sitemap。机场总榜和枫叶详情部署前后哈希一致。
+- 机场18个公开入口为15个HTTP 200、3个403；价格、流量、评级、85折和排序未改。当前 Search Console 查询、页面及索引编制现值未取得；历史导出不能证明本批收录或展示，拟12月24日和31日观察。
+
 ## 2026-12-16 枫叶机场入口补齐
 
 - 经用户审阅 9 页逐项差异并明确确认后，给 [IPLC/IEPL 机场对比](https://jiedianshouce.com/airports/iplc-iepl/)表新增首行枫叶机场，保留约 ¥5/月、45GB/月和约 ¥0.111/GB 基线；枫叶名称直达原有 85 折入口。随后按用户反馈移除表内“置顶推广”，将枫叶名称改为醒目的暖黄色链接。没有把专线营销描述写成特定运营商 IPLC/IEPL 合同证明。

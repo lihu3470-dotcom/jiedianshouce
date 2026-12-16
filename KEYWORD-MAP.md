@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| v2rayN 中文名称 PPPoE 拨号下系统代理已开但 Chrome 仍直连 | 核对连接专用代理设置、浏览器实际状态和上游 #10836 单设备报告；普通连接故障由既有总指南承接 | [中文专项](https://jiedianshouce.com/articles/v2rayn-chinese-pppoe-system-proxy-direct/)及[英文同题页](https://jiedianshouce.com/en/articles/v2rayn-chinese-pppoe-system-proxy-direct/)；12月17日上线，GSC当前索引与展示未知，拟12月24日及31日观察 |
+| v2rayN 连接成功但网页打不开 | 活动节点、核心、本地监听、系统代理、DNS 与特定网站的分层诊断；17日补中文 PPPoE 分支并纠正过度归因 | [既有总指南](https://jiedianshouce.com/articles/v2rayn-connected-but-no-internet/)；保留原URL、标题及首次发布日期，GSC逐查询现值未知 |
+| 2026-12-17 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察 IPv4 出口双来源地区记录；日期页不进 sitemap、不替代总入口 | [12月17日归档](https://jiedianshouce.com/free-nodes/2026-12-17/)；GSC索引与展示未知 |
 | v2rayN Desktop 更新提示成功但重启仍为 8.0.4 | 下载完成提示、实际 exe 路径与文件覆盖失败分流；#10856 单用户报告，PR #10855 未合并；英文同意图由同 slug 语言页承接 | [中文版本未变专项](https://jiedianshouce.com/articles/v2rayn-update-success-version-unchanged/)及[英文同题页](https://jiedianshouce.com/en/articles/v2rayn-update-success-version-unchanged/)；12月16日补齐双语互指，GSC新文索引与展示未知，拟12月23日、30日观察 |
 | v2rayN 客户端自更新下载报 403 | HTTP 下载阶段的状态、具体官方发布文件对照；与下载成功后版本未变分流 | [自更新403指南](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)；12月16日深修，原URL/标题/H1/canonical保持，GSC逐查询数据未知 |
 | 2026-12-16 免费节点批次 | 20份公开配置双出口短测、固定下载和已观察IPv4出口地区核验；日期页不替代总入口 | [12月16日上线](https://jiedianshouce.com/free-nodes/2026-12-16/)；GSC索引与展示未知 |

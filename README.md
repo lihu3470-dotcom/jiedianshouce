@@ -6,10 +6,10 @@
 
 ## 最新更新
 
-**2026-12-16**
+**2026-12-17**
 
-- 新增 [v2rayN 更新提示成功但重启仍旧版](https://jiedianshouce.com/articles/v2rayn-update-success-version-unchanged/)，深修 [客户端自更新 403 指南](https://jiedianshouce.com/articles/v2rayn-8-update-403-forbidden/)；上游 #10856 为单用户报告，PR #10855 已关闭且未合并。
-- [12月16日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-16/)上线20份、19个已核验 IPv4 出口地区、7个公开来源。双出口短测不保证此刻可用。
+- 新增 [v2rayN 中文 PPPoE 系统代理直连排查](https://jiedianshouce.com/articles/v2rayn-chinese-pppoe-system-proxy-direct/)及[英文同题页](https://jiedianshouce.com/en/articles/v2rayn-chinese-pppoe-system-proxy-direct/)，深修[连接成功但打不开网页](https://jiedianshouce.com/articles/v2rayn-connected-but-no-internet/)；上游 #10836 是单设备报告，本站未独立复现。
+- [12月17日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-17/)上线20份、15个已核验 IPv4 出口地区、8个公开来源。双出口短测不保证此刻可用。
 - 机场榜单与枫叶商业展示保持原样；Search Console 本期索引和查询数据未取得。
 - GitHub 仅同步公开方法、数量和验收记录，不存放节点配置、服务器地址或未脱敏日志。
 
