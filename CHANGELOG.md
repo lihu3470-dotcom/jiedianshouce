@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-16 枫叶机场入口补齐
+
+- 经用户审阅 9 页逐项差异并明确确认后，给 [IPLC/IEPL 机场对比](https://jiedianshouce.com/airports/iplc-iepl/)表新增首行枫叶机场，保留约 ¥5/月、45GB/月和约 ¥0.111/GB 基线；枫叶名称直达原有 85 折推广入口。没有把专线营销描述写成特定运营商 IPLC/IEPL 合同证明。
+- [机场总榜](https://jiedianshouce.com/airports/)仍以枫叶专属卡片置顶且不参与普通排序；卡片标题现在也能点击 85 折入口。7 篇机场选购、套餐、线路、AI 用途和晚高峰文章在正文前段新增枫叶推广链接。新增推广链接带 `sponsored` 标识，价格、流量、评级、其他商家顺序及核心页面标题未改。
+- 9 页线上 HTTP 200、单 H1、自 canonical、SEO 检查 PASS；390px 与 1366px 无横向溢出，IPLC/IEPL 表首行和总榜枫叶卡片已截图检查。`hreflang_watch.py` 为 212 OK、0 重复、0 错配。IndexNow 定向提交 9 页，4 个接口均返回 200。原有旧文章少量可见日期/首屏格式警告保留，未冒充本次新问题。
+- 同步修正 SEO 检查器对合法 `BlogPosting` 结构化数据的误报，并给所改的旧文章补缺失的 Twitter 卡片标记。服务器原文件备份于 `/root/backups/2026-12-16-maple-entry/`。
+
 ## 2026-12-16 SEO 规范补齐
 
 - 按用户提供的 SEO 内容维护规范，为当日 [v2rayN 更新成功仍旧版](https://jiedianshouce.com/articles/v2rayn-update-success-version-unchanged/) 补齐 [英文同题页](https://jiedianshouce.com/en/articles/v2rayn-update-success-version-unchanged/)；两页同 slug，双语与 x-default 互指，来源和适用范围按上游单用户报告表述。英文页实际补齐于北京时间 12 月 16 日下午，不追溯为原批次已完成。
