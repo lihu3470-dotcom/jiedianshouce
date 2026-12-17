@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-17 文章阅读与摘要调整
+
+- [机场优惠风险核对](https://jiedianshouce.com/articles/airport-deals-risk-history/)及[英文同题页](https://jiedianshouce.com/en/articles/airport-deals-risk-history/)各新增四项页内目录，缩短并统一 meta、OG、Twitter 与结构化数据摘要。原有标题、H1、canonical、日期及枫叶入口未改；网站地图 lastmod 未提升。
+- 两页线上 SEO 检查均 PASS，语言互指无重复或错配；390px 与 1366px 目录可点击且页面无横向溢出、坏图。中文页原有首屏 short-answer 缺失、英文页来源与边界提示缺失仍待内容深修。本轮没有新增转化入口：常规文章原有枫叶入口与事件脚本已覆盖。
+- Search Console 近期查询和页面数据未取得，不据此推断排名或转化变化。后续按实际曝光和排名选择下一批页面，避免批量改标题或日期。
+
 ## 2026-12-17
 
 - 上线 [v2rayN 中文 PPPoE 系统代理直连排查](https://jiedianshouce.com/articles/v2rayn-chinese-pppoe-system-proxy-direct/)与[英文同题页](https://jiedianshouce.com/en/articles/v2rayn-chinese-pppoe-system-proxy-direct/)，深修[连接成功但打不开网页](https://jiedianshouce.com/articles/v2rayn-connected-but-no-internet/)：补分层表、中文拨号分支和 FAQ 事实边界。#10836 为上游单设备报告，不推断所有版本已修复。
