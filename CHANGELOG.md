@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-18
+
+- 上线 [Clash Verge Rev listener 端口 invalid range 排查](https://jiedianshouce.com/articles/clash-verge-rev-listener-port-invalid-range/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-listener-port-invalid-range/)；深修 [Hiddify Linux exit status 127](https://jiedianshouce.com/en/articles/hiddify-linux-tun-exit-status-127/)，区分上游 #2411/#2423 状态、127 含义与动态库错误。#8970 为单用户报告，未独立复现或推断正式版修复。
+- [18日免费节点](https://jiedianshouce.com/free-nodes/2026-12-18/)上线20份、15个已观察 IPv4 出口地区、9个公开来源。13个公开源可读，跨历史端点去重后1168个新候选；240份真实代理预筛、180份通过，100份双端测试、91份请求及固定下载达标、86份首轮地区通过。入选20份共400/400次 HTTPS 请求与40/40次262144字节固定下载成功，北京时间00:20:52—00:26:15短测，00:30:29—00:31:03再次核对地区。只代表当时，未做客户端实机导入、IPv6地区或海豚测速。
+- 52个发布文件线上响应与哈希一致，283个 sitemap 页面200、单H1、自canonical；robots、搜索及机场两页200。机场榜单与枫叶详情部署前后哈希不变，商业字段未改。
+- Search Console 12月6—12日英文 Hiddify 127 页为153展示、0点击、平均排名14.93；13日后效果数据稀疏，索引现值未取得，不推断本批收录或排名变化。计划12月25日、1月1日复看。
+
 ## 2026-12-17 文章阅读与摘要调整
 
 - [机场优惠风险核对](https://jiedianshouce.com/articles/airport-deals-risk-history/)及[英文同题页](https://jiedianshouce.com/en/articles/airport-deals-risk-history/)各新增四项页内目录，缩短并统一 meta、OG、Twitter 与结构化数据摘要。原有标题、H1、canonical、日期及枫叶入口未改；网站地图 lastmod 未提升。

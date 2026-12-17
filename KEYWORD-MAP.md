@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev 扩展脚本生成 listener 端口 invalid range | #8970 中生成端口小数及科学记数法与 Mihomo 校验冲突；原始订阅 YAML、端口占用和 TUN 连通另由既有页面承接 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-listener-port-invalid-range/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-listener-port-invalid-range/)；12月18日上线，GSC索引与展示未知 |
+| Hiddify Linux exit status 127 | 权限提示、命令和动态库加载的分流；深修 #2411/#2423 状态和退出码边界 | [既有英文专项](https://jiedianshouce.com/en/articles/hiddify-linux-tun-exit-status-127/)；12月6—12日153展示、0点击、平均排名14.93，12月18日深修 |
+| 2026-12-18 免费节点批次 | 20份公开配置的双出口 HTTPS、固定下载和已观察 IPv4 出口地区短测记录；日期页不替代固定总入口 | [12月18日记录](https://jiedianshouce.com/free-nodes/2026-12-18/)；GSC索引与展示未知 |
 | v2rayN 中文名称 PPPoE 拨号下系统代理已开但 Chrome 仍直连 | 核对连接专用代理设置、浏览器实际状态和上游 #10836 单设备报告；普通连接故障由既有总指南承接 | [中文专项](https://jiedianshouce.com/articles/v2rayn-chinese-pppoe-system-proxy-direct/)及[英文同题页](https://jiedianshouce.com/en/articles/v2rayn-chinese-pppoe-system-proxy-direct/)；12月17日上线，GSC当前索引与展示未知，拟12月24日及31日观察 |
 | v2rayN 连接成功但网页打不开 | 活动节点、核心、本地监听、系统代理、DNS 与特定网站的分层诊断；17日补中文 PPPoE 分支并纠正过度归因 | [既有总指南](https://jiedianshouce.com/articles/v2rayn-connected-but-no-internet/)；保留原URL、标题及首次发布日期，GSC逐查询现值未知 |
 | 2026-12-17 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察 IPv4 出口双来源地区记录；日期页不进 sitemap、不替代总入口 | [12月17日归档](https://jiedianshouce.com/free-nodes/2026-12-17/)；GSC索引与展示未知 |

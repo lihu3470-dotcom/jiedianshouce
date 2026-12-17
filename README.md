@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-17**
+**2026-12-18**
 
-- 新增 [v2rayN 中文 PPPoE 系统代理直连排查](https://jiedianshouce.com/articles/v2rayn-chinese-pppoe-system-proxy-direct/)及[英文同题页](https://jiedianshouce.com/en/articles/v2rayn-chinese-pppoe-system-proxy-direct/)，深修[连接成功但打不开网页](https://jiedianshouce.com/articles/v2rayn-connected-but-no-internet/)；上游 #10836 是单设备报告，本站未独立复现。
-- [12月17日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-17/)上线20份、15个已核验 IPv4 出口地区、8个公开来源。双出口短测不保证此刻可用。
-- 机场榜单与枫叶商业展示保持原样；Search Console 本期索引和查询数据未取得。
+- 新增 [Clash Verge Rev 扩展脚本端口 invalid range 排查](https://jiedianshouce.com/articles/clash-verge-rev-listener-port-invalid-range/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-listener-port-invalid-range/)；深修 [Hiddify Linux exit status 127](https://jiedianshouce.com/en/articles/hiddify-linux-tun-exit-status-127/)。上游故障是单用户报告，本站未独立复现。
+- [12月18日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-18/)上线20份，覆盖15个已核验 IPv4 出口地区、9个公开来源；双出口短测不保证此刻可用。
+- 机场榜单与枫叶商业展示保持原样；Search Console 本期索引报告未取得，近期效果数据稀疏。
 - GitHub 仅同步公开方法、数量和验收记录，不存放节点配置、服务器地址或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
