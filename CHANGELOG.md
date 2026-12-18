@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-19
+
+- 上线 [Clash Verge Rev 关代理和 TUN 后流量计数仍增长](https://jiedianshouce.com/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)，深修[远程配置 invalid YAML 英文指南](https://jiedianshouce.com/en/articles/clash-verge-rev-remote-profile-invalid-yaml/)。#9012 为单用户报告，没有机场后台扣量前后数据；旧文按 #2374/#471 分流格式、HTTP 与节点加载。
+- [19日免费节点](https://jiedianshouce.com/free-nodes/2026-12-19/)上线20份、12个已观察 IPv4 出口地区、7个公开来源。13个公开源可读，跨历史端点去重后1680个新候选；240份真实代理预筛、125份通过，100份双端正式测试、79份请求及固定下载达标。入选20份共394/400次 HTTPS 请求成功、40/40次262144字节固定下载成功；北京时间01:09:55—01:17:33短测、01:20:32—01:21:03再次核对地区。短测不保证当前可用；未做客户端实机导入、IPv6地区或海豚测速。
+- 机场16个公开外链为13个HTTP 200、3个403，403不推断停运。机场榜单与枫叶详情未改。Search Console 11月20日至12月17日英文 invalid YAML 页209展示、2点击、平均排名17.9；13日后日数据稀疏，网页索引现值未取得，不推断本批收录。计划12月26日及2027年1月2日复看。
+
 ## 2026-12-18
 
 - 上线 [Clash Verge Rev listener 端口 invalid range 排查](https://jiedianshouce.com/articles/clash-verge-rev-listener-port-invalid-range/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-listener-port-invalid-range/)；深修 [Hiddify Linux exit status 127](https://jiedianshouce.com/en/articles/hiddify-linux-tun-exit-status-127/)，区分上游 #2411/#2423 状态、127 含义与动态库错误。#8970 为单用户报告，未独立复现或推断正式版修复。

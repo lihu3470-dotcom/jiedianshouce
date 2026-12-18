@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-18**
+**2026-12-19**
 
-- 新增 [Clash Verge Rev 扩展脚本端口 invalid range 排查](https://jiedianshouce.com/articles/clash-verge-rev-listener-port-invalid-range/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-listener-port-invalid-range/)；深修 [Hiddify Linux exit status 127](https://jiedianshouce.com/en/articles/hiddify-linux-tun-exit-status-127/)。上游故障是单用户报告，本站未独立复现。
-- [12月18日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-18/)上线20份，覆盖15个已核验 IPv4 出口地区、9个公开来源；双出口短测不保证此刻可用。
-- 机场榜单与枫叶商业展示保持原样；Search Console 本期索引报告未取得，近期效果数据稀疏。
+- 新增 [Clash Verge Rev 关代理和 TUN 后流量计数仍增长](https://jiedianshouce.com/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)；深修[远程配置 invalid YAML 英文指南](https://jiedianshouce.com/en/articles/clash-verge-rev-remote-profile-invalid-yaml/)。单用户报告不能证明机场实际扣量。
+- [12月19日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-19/)上线20份，覆盖12个已核验 IPv4 出口地区、7个公开来源；短测不保证此刻可用。
+- 机场榜单与枫叶商业展示保持原样；Search Console 网页索引现值未取得，近期效果数据稀疏。
 - GitHub 仅同步公开方法、数量和验收记录，不存放节点配置、服务器地址或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
