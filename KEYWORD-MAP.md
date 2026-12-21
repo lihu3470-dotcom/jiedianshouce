@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev 切换模式后 TUN 网卡短暂监听并消失 | 区分系统代理成功、运行内核状态、虚拟网卡生命周期和有效路由；#9025 为单用户单次报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)；12月22日上线，GSC新文索引与展示未知，拟12月29日和1月5日观察 |
+| Clash Verge Rev TUN 已开启但无网络 | 系统代理基线、内核运行状态、适配器、路由及DNS的通用排障；短暂监听后消失由专项承接 | [既有英文总指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)；12月13—19日4展示、0点击、平均排名6.2，12月22日深修 |
+| 2026-12-22 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与已观察IPv4出口双来源地区短测记录；日期页不替代固定总入口 | [12月22日记录](https://jiedianshouce.com/free-nodes/2026-12-22/)；GSC索引与展示未知 |
 | Clash Verge Rev Netflix 解锁测试地区与代理出口不符 | 分辨 Fast.com CDN、代理出口和 Netflix 实际片库；上游 #9032 为单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-netflix-unlock-country-mismatch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-netflix-unlock-country-mismatch/)；12月21日上线，GSC新文索引与展示未知，拟12月28日及1月4日观察 |
 | 选择节点地区 | 核对代理出口与目标服务观察，区分网络路径、CDN和片库 | [既有英文指南](https://jiedianshouce.com/en/articles/choose-node-region/)；11月23日至12月20日98展示、0点击、平均排名10.5，12月21日深修 |
 | 2026-12-21 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与已观察IPv4出口双来源地区短测记录；日期页不替代固定总入口 | [12月21日记录](https://jiedianshouce.com/free-nodes/2026-12-21/)；GSC索引与展示未知 |

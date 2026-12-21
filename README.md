@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-21**
+**2026-12-22**
 
-- 新增 [Clash Verge Rev Netflix 解锁测试地区与出口不符](https://jiedianshouce.com/articles/clash-verge-rev-netflix-unlock-country-mismatch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-netflix-unlock-country-mismatch/)；深修[英文节点地区选择指南](https://jiedianshouce.com/en/articles/choose-node-region/)。
-- [12月21日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-21/)上线20份，覆盖20个已观察 IPv4 出口地区、7个公开来源；短测不保证此刻可用。
-- 51个文件线上逐字节一致，320个 sitemap 页面通过验收。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
+- 新增 [Clash Verge Rev 模式切换后 TUN 网卡消失](https://jiedianshouce.com/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)；深修[英文 TUN 不工作指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)并修复旧文目录结构。
+- [12月22日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-22/)上线20份，覆盖20个已观察 IPv4 出口地区、9个公开来源；短测不保证此刻可用。
+- 51个文件线上逐字节匹配，323个 sitemap 页面通过验收。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
 - GitHub 仅记录公开方法、数量和验收结果，不存放节点配置、服务器地址或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。

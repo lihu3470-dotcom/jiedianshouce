@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-22
+
+- 上线 [Clash Verge Rev 切换全局模式后 TUN 网卡消失](https://jiedianshouce.com/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)；深修[英文 TUN 不工作指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)，重写诊断分层并修复旧文目录结构，保留2026-11-14首次发布日期。上游 #9025 是单台 Windows 设备一次报告；未确认竞争条件或新版修复。
+- [22日免费节点](https://jiedianshouce.com/free-nodes/2026-12-22/)上线20份，覆盖20个已观察 IPv4 出口地区、9个公开来源。13个公开源可读，跨历史端点去重后2084个新候选；240份真实代理预筛、184份通过，100份双端正式测试、95份请求及固定下载达标。入选20份共399/400次 HTTPS 请求成功、40/40次262144字节固定下载成功。北京时间00:27:48—00:32:01短测，00:35:29—00:36:01按两家地理来源复核。未做目标客户端实机导入、IPv6地区或海豚测速，短测不保证当前可用。
+- 51/51个发布文件逐字节匹配，323个 sitemap 页面验收通过；robots、机场两页和搜索页HTTP 200，最新YAML含20份。机场榜单和枫叶详情部署前后文件哈希不变，共享样式与脚本字节不变。16个机场公开外链为13个HTTP 200、3个403；403不代表停运。
+- Search Console 最近可用完整日期至12月19日；12月13—19日英文 TUN 不工作页4展示、0点击、平均排名6.2。全站近期数据异常稀疏、网页索引现值未取得，不推断本批新文已收录。计划12月29日和2027年1月5日复看。
+
 ## 2026-12-21
 
 - 上线 [Clash Verge Rev Netflix 解锁测试地区与出口不符](https://jiedianshouce.com/articles/clash-verge-rev-netflix-unlock-country-mismatch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-netflix-unlock-country-mismatch/)，深修[英文节点地区选择指南](https://jiedianshouce.com/en/articles/choose-node-region/)。基于上游 #9032 与固定源码提交，区分 Fast.com CDN、代理出口和 Netflix 片库；单用户报告不代表普遍问题。旧文保留原 URL、标题和首次发布日期。
