@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev Netflix 解锁测试地区与代理出口不符 | 分辨 Fast.com CDN、代理出口和 Netflix 实际片库；上游 #9032 为单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-netflix-unlock-country-mismatch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-netflix-unlock-country-mismatch/)；12月21日上线，GSC新文索引与展示未知，拟12月28日及1月4日观察 |
+| 选择节点地区 | 核对代理出口与目标服务观察，区分网络路径、CDN和片库 | [既有英文指南](https://jiedianshouce.com/en/articles/choose-node-region/)；11月23日至12月20日98展示、0点击、平均排名10.5，12月21日深修 |
+| 2026-12-21 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与已观察IPv4出口双来源地区短测记录；日期页不替代固定总入口 | [12月21日记录](https://jiedianshouce.com/free-nodes/2026-12-21/)；GSC索引与展示未知 |
 | Clash Verge Rev 关系统代理和 TUN 后首页计数仍增长 | 区分客户端计数、连接记录与机场实际扣量；不把单用户 #9012 报告推成已证实计费缺陷 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)；12月19日上线，GSC索引与展示未知，拟12月26日及1月2日观察 |
 | Clash Verge Rev 远程配置 invalid YAML | HTTP 获取、内容格式、YAML 结构和节点加载分阶段排查；旧页保留原URL及首次发布日期 | [既有英文指南](https://jiedianshouce.com/en/articles/clash-verge-rev-remote-profile-invalid-yaml/)；11月20日至12月17日209展示、2点击、平均排名17.9，12月19日深修 |
 | 2026-12-19 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与已观察IPv4出口双来源地区短测记录；日期页不替代固定总入口 | [12月19日记录](https://jiedianshouce.com/free-nodes/2026-12-19/)；GSC索引与展示未知 |

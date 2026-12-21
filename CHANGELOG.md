@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-21
+
+- 上线 [Clash Verge Rev Netflix 解锁测试地区与出口不符](https://jiedianshouce.com/articles/clash-verge-rev-netflix-unlock-country-mismatch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-netflix-unlock-country-mismatch/)，深修[英文节点地区选择指南](https://jiedianshouce.com/en/articles/choose-node-region/)。基于上游 #9032 与固定源码提交，区分 Fast.com CDN、代理出口和 Netflix 片库；单用户报告不代表普遍问题。旧文保留原 URL、标题和首次发布日期。
+- [21日免费节点](https://jiedianshouce.com/free-nodes/2026-12-21/)上线20份，覆盖20个已观察 IPv4 出口地区、7个公开来源。13个公开源可读；跨历史端点去重后2624个新候选，240份真实代理预筛、154份通过，100份双端正式测试、94份请求和固定下载达标。入选20份合计399/400次 HTTPS 请求成功、40/40次262144字节固定下载成功。北京时间11:38:58—11:43:50短测，11:48:23—11:48:56按两家地理来源复核。未做目标客户端实机导入、IPv6地区或海豚测速；短测不保证当前可用。
+- 51/51个生产文件逐字节匹配，320个 sitemap 页面验收通过；robots、机场两页和搜索页为HTTP 200，最新YAML含20份。机场榜单和枫叶详情部署前后文件哈希不变。16个机场公开外链为13个HTTP 200、3个403；403不代表停运。
+- Search Console 11月23日至12月20日英文地区选择页98展示、0点击、平均排名10.5；近期日数据稀疏，网页索引现值未取得。本批新文不推断已收录。计划12月28日和2027年1月4日复看。
+
 ## 2026-12-19
 
 - 上线 [Clash Verge Rev 关代理和 TUN 后流量计数仍增长](https://jiedianshouce.com/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)，深修[远程配置 invalid YAML 英文指南](https://jiedianshouce.com/en/articles/clash-verge-rev-remote-profile-invalid-yaml/)。#9012 为单用户报告，没有机场后台扣量前后数据；旧文按 #2374/#471 分流格式、HTTP 与节点加载。

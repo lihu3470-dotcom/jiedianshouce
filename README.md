@@ -6,12 +6,12 @@
 
 ## 最新更新
 
-**2026-12-19**
+**2026-12-21**
 
-- 新增 [Clash Verge Rev 关代理和 TUN 后流量计数仍增长](https://jiedianshouce.com/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-traffic-counter-proxy-tun-off/)；深修[远程配置 invalid YAML 英文指南](https://jiedianshouce.com/en/articles/clash-verge-rev-remote-profile-invalid-yaml/)。单用户报告不能证明机场实际扣量。
-- [12月19日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-19/)上线20份，覆盖12个已核验 IPv4 出口地区、7个公开来源；短测不保证此刻可用。
-- 机场榜单与枫叶商业展示保持原样；Search Console 网页索引现值未取得，近期效果数据稀疏。
-- GitHub 仅同步公开方法、数量和验收记录，不存放节点配置、服务器地址或未脱敏日志。
+- 新增 [Clash Verge Rev Netflix 解锁测试地区与出口不符](https://jiedianshouce.com/articles/clash-verge-rev-netflix-unlock-country-mismatch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-netflix-unlock-country-mismatch/)；深修[英文节点地区选择指南](https://jiedianshouce.com/en/articles/choose-node-region/)。
+- [12月21日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-21/)上线20份，覆盖20个已观察 IPv4 出口地区、7个公开来源；短测不保证此刻可用。
+- 51个文件线上逐字节一致，320个 sitemap 页面通过验收。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
+- GitHub 仅记录公开方法、数量和验收结果，不存放节点配置、服务器地址或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
 每日发布前后的强制检查见 [每日发布一致性清单](docs/DAILY-PUBLISH-CHECKLIST.md)。
