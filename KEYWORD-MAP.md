@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Fedora Clash Verge Rev RPM 更新后仍运行旧进程 | 安装包已更新、受控重启失败与重复下载分阶段排查；#9004单用户记录 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)；12月23日上线，GSC索引与展示未知，拟12月30日及1月6日观察 |
+| 免费节点延迟显示正常但页面打不开 | 核对测试方法、真实代理HTTPS、DNS/TLS及固定下载；不从直接IP请求单独推断DNS | [既有英文指南](https://jiedianshouce.com/en/articles/free-node-not-working/)；12月14—20日3展示、0点击、平均排名11.7，12月23日深修 |
+| 2026-12-23 免费节点批次 | 20份公开配置双出口HTTPS、固定下载与已观察IPv4出口双来源地区记录 | [23日记录](https://jiedianshouce.com/free-nodes/2026-12-23/)；GSC索引与展示未知 |
 | Clash Verge Rev 切换模式后 TUN 网卡短暂监听并消失 | 区分系统代理成功、运行内核状态、虚拟网卡生命周期和有效路由；#9025 为单用户单次报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)；12月22日上线，GSC新文索引与展示未知，拟12月29日和1月5日观察 |
 | Clash Verge Rev TUN 已开启但无网络 | 系统代理基线、内核运行状态、适配器、路由及DNS的通用排障；短暂监听后消失由专项承接 | [既有英文总指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)；12月13—19日4展示、0点击、平均排名6.2，12月22日深修 |
 | 2026-12-22 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与已观察IPv4出口双来源地区短测记录；日期页不替代固定总入口 | [12月22日记录](https://jiedianshouce.com/free-nodes/2026-12-22/)；GSC索引与展示未知 |

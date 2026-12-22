@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-23
+
+- 上线 [Fedora Clash Verge Rev RPM 更新后仍运行旧版](https://jiedianshouce.com/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)；基于上游 #9004 单用户报告，区分下载安装、运行进程与受控重启，未把重装服务或重启单独写成已证实修复。深修[英文免费节点故障指南](https://jiedianshouce.com/en/articles/free-node-not-working/)，纠正直接 IP HTTPS、延迟测试及跨客户端判断，保留2026-11-21首次发布日期。
+- [23日免费节点](https://jiedianshouce.com/free-nodes/2026-12-23/)上线20份，覆盖14个已观察 IPv4 出口地区、9个公开来源。13个公开源可读、跨历史去重后2193个新端点；240份真实代理预筛、180份通过，100份双出口正式测试、94份双端请求与固定下载达标，86份通过首次地区核验。入选20份共396/400次 HTTPS 请求成功、40/40次262144字节固定下载成功。北京时间02:03:08—02:07:34短测、02:10:49—02:11:22地区复核。未做目标客户端实机导入、IPv6地区或海豚测速，短测不保证当前可用。
+- 51/51个发布文件与线上字节一致、319个sitemap页面验收通过；robots、机场两页和搜索页HTTP 200，最新YAML含20份。机场榜单与枫叶详情部署前后文件哈希不变；16个机场公开外链为13个HTTP 200、3个403，403不代表停运。
+- Search Console 最近可用完整日为12月20日；12月14—20日全站100展示、0点击，英文免费节点故障页3展示、0点击、平均排名11.7。网页索引现值未取得，不推断新文已收录；计划12月30日和2027年1月6日复看。
+
 ## 2026-12-22
 
 - 上线 [Clash Verge Rev 切换全局模式后 TUN 网卡消失](https://jiedianshouce.com/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)；深修[英文 TUN 不工作指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)，重写诊断分层并修复旧文目录结构，保留2026-11-14首次发布日期。上游 #9025 是单台 Windows 设备一次报告；未确认竞争条件或新版修复。

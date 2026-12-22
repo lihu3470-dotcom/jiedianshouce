@@ -6,12 +6,12 @@
 
 ## 最新更新
 
-**2026-12-22**
+**2026-12-23**
 
-- 新增 [Clash Verge Rev 模式切换后 TUN 网卡消失](https://jiedianshouce.com/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)；深修[英文 TUN 不工作指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)并修复旧文目录结构。
-- [12月22日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-22/)上线20份，覆盖20个已观察 IPv4 出口地区、9个公开来源；短测不保证此刻可用。
-- 51个文件线上逐字节匹配，323个 sitemap 页面通过验收。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
-- GitHub 仅记录公开方法、数量和验收结果，不存放节点配置、服务器地址或未脱敏日志。
+- 新增 [Fedora 上 Clash Verge Rev RPM 更新后仍运行旧版](https://jiedianshouce.com/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)；深修[英文免费节点故障指南](https://jiedianshouce.com/en/articles/free-node-not-working/)的 DNS、HTTPS、延迟测试判断。
+- [12月23日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-23/)上线20份，覆盖14个已观察 IPv4 出口地区、9个公开来源；短测不保证当前可用。
+- 51个生产文件上线、319个 sitemap 页面验收通过。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
+- GitHub 仅记录公开方法、数量和验收结果，不存放节点配置、原始出口 IP 或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
 每日发布前后的强制检查见 [每日发布一致性清单](docs/DAILY-PUBLISH-CHECKLIST.md)。
