@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Windows 11 关闭 Clash Verge Rev 开机启动后仍自动打开 | 区分应用开关、Windows 启动项、注册表 Run/RunOnce 和实际进程启动时间；#9064 为单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)；12月24日上线，GSC索引与展示未知，拟12月31日及1月7日观察 |
+| Clash Verge Rev 管理员自启后 TUN 短时断网 | 核对启动和服务时间线；#8762 已关闭且未合并，不作为已发布修复 | [既有中文指南](https://jiedianshouce.com/articles/clash-verge-rev-windows-admin-startup-tun-disconnect/)；12月24日深修，GSC新数据未取得 |
+| 2026-12-24 免费节点批次 | 20份公开配置双出口HTTPS、固定下载与已观察IPv4出口双来源地区记录 | [24日记录](https://jiedianshouce.com/free-nodes/2026-12-24/)；GSC索引与展示未知 |
 | Fedora Clash Verge Rev RPM 更新后仍运行旧进程 | 安装包已更新、受控重启失败与重复下载分阶段排查；#9004单用户记录 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)；12月23日上线，GSC索引与展示未知，拟12月30日及1月6日观察 |
 | 免费节点延迟显示正常但页面打不开 | 核对测试方法、真实代理HTTPS、DNS/TLS及固定下载；不从直接IP请求单独推断DNS | [既有英文指南](https://jiedianshouce.com/en/articles/free-node-not-working/)；12月14—20日3展示、0点击、平均排名11.7，12月23日深修 |
 | 2026-12-23 免费节点批次 | 20份公开配置双出口HTTPS、固定下载与已观察IPv4出口双来源地区记录 | [23日记录](https://jiedianshouce.com/free-nodes/2026-12-23/)；GSC索引与展示未知 |

@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-24
+
+- 上线[Windows 11 关闭 Clash Verge Rev 开机启动后仍自动打开](https://jiedianshouce.com/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)。上游 #9064 为单用户报告，文章区分应用开关、Windows 启动项和 Run/RunOnce，不把托盘或更新警告当作已证实原因。深修[管理员自启后 TUN 短时断网旧文](https://jiedianshouce.com/articles/clash-verge-rev-windows-admin-startup-tun-disconnect/)：上游 #8762 已于12月10日关闭且未合并，保留原首次发布日期，并说明本站未独立复现。
+- [24日免费节点](https://jiedianshouce.com/free-nodes/2026-12-24/)上线20份，覆盖15个已观察 IPv4 出口地区、9个公开来源。13个公开源可读、跨历史去重后2102个新端点；240份真实代理预筛、166份通过，100份双出口正式测试、92份双端请求与固定下载达标，91份通过首次地区核验。入选20份共400/400次 HTTPS 请求成功、40/40次262144字节固定下载成功。北京时间01:01:06—01:05:44短测、01:08:58—01:09:29地区核验。未做目标客户端实机导入、IPv6地区或海豚测速，短测不保证当前可用。
+- 50/50个发布文件与线上字节一致、321个sitemap页面验收通过；robots、机场两页和搜索页HTTP 200，最新YAML含20份。机场榜单与枫叶详情部署前后文件哈希不变；16个机场公开外链为13个HTTP 200、3个403，403不代表停运。
+- Search Console 最近可用完整日为12月20日；12月14—20日全站100展示、0点击。网页索引现值未取得，不推断新文已收录；计划12月31日和2027年1月7日复看。
+
 ## 2026-12-23
 
 - 上线 [Fedora Clash Verge Rev RPM 更新后仍运行旧版](https://jiedianshouce.com/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)；基于上游 #9004 单用户报告，区分下载安装、运行进程与受控重启，未把重装服务或重启单独写成已证实修复。深修[英文免费节点故障指南](https://jiedianshouce.com/en/articles/free-node-not-working/)，纠正直接 IP HTTPS、延迟测试及跨客户端判断，保留2026-11-21首次发布日期。

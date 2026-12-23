@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-23**
+**2026-12-24**
 
-- 新增 [Fedora 上 Clash Verge Rev RPM 更新后仍运行旧版](https://jiedianshouce.com/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/)；深修[英文免费节点故障指南](https://jiedianshouce.com/en/articles/free-node-not-working/)的 DNS、HTTPS、延迟测试判断。
-- [12月23日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-23/)上线20份，覆盖14个已观察 IPv4 出口地区、9个公开来源；短测不保证当前可用。
-- 51个生产文件上线、319个 sitemap 页面验收通过。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
+- 新增 [Windows 11 关闭 Clash Verge Rev 开机启动后仍自动打开](https://jiedianshouce.com/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)；深修[管理员自启后 TUN 短时断网旧文](https://jiedianshouce.com/articles/clash-verge-rev-windows-admin-startup-tun-disconnect/)，纠正上游提案状态。
+- [12月24日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-24/)上线20份，覆盖15个已观察 IPv4 出口地区、9个公开来源；短测不保证当前可用。
+- 50个生产文件、321个 sitemap 页面验收通过。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
 - GitHub 仅记录公开方法、数量和验收结果，不存放节点配置、原始出口 IP 或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
