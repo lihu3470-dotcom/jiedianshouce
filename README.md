@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-24**
+**2026-12-25**
 
-- 新增 [Windows 11 关闭 Clash Verge Rev 开机启动后仍自动打开](https://jiedianshouce.com/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)；深修[管理员自启后 TUN 短时断网旧文](https://jiedianshouce.com/articles/clash-verge-rev-windows-admin-startup-tun-disconnect/)，纠正上游提案状态。
-- [12月24日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-24/)上线20份，覆盖15个已观察 IPv4 出口地区、9个公开来源；短测不保证当前可用。
-- 50个生产文件、321个 sitemap 页面验收通过。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
+- 新增 [macOS 全屏时 Clash Verge Rev 托盘菜单不弹出](https://jiedianshouce.com/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)；在[客户端教程](https://jiedianshouce.com/tools/clash-verge-rev/)中补充对照步骤并修复故障索引的页面结构。
+- [12月25日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-25/)上线20份，覆盖20个已观察 IPv4 出口地区、8个公开来源；短测不保证当前可用。
+- 48个生产文件和322个 sitemap 页面验收通过。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
 - GitHub 仅记录公开方法、数量和验收结果，不存放节点配置、原始出口 IP 或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。

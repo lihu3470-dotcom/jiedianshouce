@@ -1,13 +1,13 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jiedianshouce.com/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://jiedianshouce.com/free-nodes/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://jiedianshouce.com/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://jiedianshouce.com/free-nodes/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/free-nodes-import-v2rayn/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/free-nodes-import-clash-verge-rev/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/tools/karing/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/tools/hiddify/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://jiedianshouce.com/tools/flclash/</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://jiedianshouce.com/tools/clash-verge-rev/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://jiedianshouce.com/tools/clash-verge-rev/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/clash-subscription-updated-no-nodes/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/tools/v2rayn/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://jiedianshouce.com/tools/v2rayng/</loc><lastmod>2026-12-22</lastmod></url>
@@ -74,7 +74,7 @@
 <url><loc>https://jiedianshouce.com/authors/editorial-team/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/shadowrocket-connected-no-internet/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/v2rayng-connected-no-internet/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://jiedianshouce.com/free-nodes/archive/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://jiedianshouce.com/free-nodes/archive/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://jiedianshouce.com/airports/iplc-iepl/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/updates/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://jiedianshouce.com/updates/2026-10-26/</loc><lastmod>2026-12-16</lastmod></url>
@@ -318,4 +318,8 @@
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-fedora-rpm-update-restarts-old-version/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://jiedianshouce.com/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/</loc><lastmod>2026-12-24</lastmod></url><url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/</loc><lastmod>2026-12-24</lastmod></url><url><loc>https://jiedianshouce.com/articles/daily-update-2026-12-24/</loc><lastmod>2026-12-24</lastmod></url></urlset>
+<url><loc>https://jiedianshouce.com/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://jiedianshouce.com/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/</loc><lastmod>2026-12-25</lastmod></url>
+</urlset>

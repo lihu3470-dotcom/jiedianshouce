@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-25
+
+- 上线[macOS 全屏时 Clash Verge Rev 托盘菜单不弹出](https://jiedianshouce.com/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)。上游 #9063 为单用户报告，菜单图标点击事件与可见菜单分开判断；单屏报告没有与 tray-icon #318 副屏提案确立共同根因。在[客户端教程](https://jiedianshouce.com/tools/clash-verge-rev/)增补三状态对照、脱敏日志要求和独立复现边界，修复既有故障索引误嵌入示意界面的结构，保持原URL、标题与H1。
+- [25日免费节点](https://jiedianshouce.com/free-nodes/2026-12-25/)上线20份，覆盖20个已观察 IPv4 出口地区、8个公开来源。13个公开源可读，跨历史去重后3009个新端点；240份真实代理预筛、129份通过；100份在两台不同公网出口主机做各10次HTTPS请求与固定文件下载，87份双端达标、80份通过首次地区核验。入选20份共398/400次HTTPS请求成功、40/40次262144字节下载成功；北京时间04:09:00—04:14:44短测、04:18:20—04:18:52地区复核。未做目标客户端实机导入、IPv6地区或海豚测速，短测不保证当前可用。
+- 48/48个发布文件与线上字节一致、322个sitemap页面验收通过；官方sitemap同步脚本新增中英文文章。robots、搜索、机场两页HTTP 200，最新YAML含20份。机场榜单与枫叶详情部署前后文件哈希不变；16个机场公开外链为13个HTTP 200、3个403，403不代表停运。
+- Search Console 最近可用完整日为12月22日；12月16—22日全站75展示、0点击、CTR 0%。查询表仅露出“ipc error”1展示，网页索引现值未取得，不推断新文需求量或收录；计划2027年1月1日和1月8日复看。
+- `/root/fix_sitemap_lastmod.py` 的历史哈希状态过旧，预备一次更新216个旧页面，触发40页保护阈值并自动中止；未强制批量修改日期。后续调查状态文件，再逐页确认真实改动。
+
 ## 2026-12-24
 
 - 上线[Windows 11 关闭 Clash Verge Rev 开机启动后仍自动打开](https://jiedianshouce.com/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/)。上游 #9064 为单用户报告，文章区分应用开关、Windows 启动项和 Run/RunOnce，不把托盘或更新警告当作已证实原因。深修[管理员自启后 TUN 短时断网旧文](https://jiedianshouce.com/articles/clash-verge-rev-windows-admin-startup-tun-disconnect/)：上游 #8762 已于12月10日关闭且未合并，保留原首次发布日期，并说明本站未独立复现。
