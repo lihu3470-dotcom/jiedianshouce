@@ -6,11 +6,11 @@
 
 ## 最新更新
 
-**2026-12-26**
+**2026-12-27**
 
-- 新增 [macOS iPhone USB 切换 Wi-Fi 后 TUN 断流](https://jiedianshouce.com/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)；深修[英文 TUN 总指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)。上游 #9091 为间歇个案，本站未独立复现。
-- [12月26日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-26/)上线20份，覆盖20个已观察 IPv4 出口地区、7个公开来源；短测不保证当前可用。
-- 49个生产文件和324个 sitemap 页面验收通过。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
+- 新增 [Clash Verge Rev 内网域名 DNS 策略排查](https://jiedianshouce.com/articles/clash-verge-rev-nameserver-policy-order-private-domain/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-nameserver-policy-order-private-domain/)；深修[DNS 故障总指南](https://jiedianshouce.com/articles/proxy-dns-failure/)。上游 #9085 为单用户报告，本站未独立复现。
+- [12月27日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-27/)上线20份，覆盖20个已观察 IPv4 出口地区、5个公开来源；短测不保证当前可用。
+- 50个生产文件和326个 sitemap 页面验收通过；英文 YAML 验证工具页统计标签已补齐。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
 - GitHub 仅记录公开方法、数量和验收结果，不存放节点配置、原始出口 IP 或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。

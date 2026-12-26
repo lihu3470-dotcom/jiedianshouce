@@ -6,6 +6,8 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev 内网域名未走 system，nameserver-policy 与实际 DNS 查询不一致 | 对照源 YAML、合并运行配置、内网系统解析和实际 DoH 上游；#9085 为单用户报告，排序因果未确认 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-nameserver-policy-order-private-domain/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-nameserver-policy-order-private-domain/)；12月27日上线，索引与展示未知，拟1月3日和1月10日观察 |
+| 2026-12-27 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载和20个已观察IPv4出口地区 | [27日记录](https://jiedianshouce.com/free-nodes/2026-12-27/)；GSC索引与展示未知 |
 | macOS 从 iPhone USB 共享切到同手机 Wi-Fi 热点后 TUN 仍开但 HTTPS 断流 | 用直连基线、网络切换时间和一次 TUN 重启对照间歇故障；#9091 单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)；12月26日上线，索引与展示未知，拟1月2日和1月9日观察 |
 | 2026-12-26 免费节点批次 | 20份公开配置的双出口HTTPS与固定下载，记录20个已观察IPv4出口地区 | [26日记录](https://jiedianshouce.com/free-nodes/2026-12-26/)；GSC索引与展示未知 |
 | macOS 全屏 Space 点击 Clash Verge Rev 菜单栏图标无菜单 | 对照主窗口打开/隐藏、普通桌面/原生全屏与托盘事件日志；#9063单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)；12月25日上线，GSC索引与展示未知，拟1月1日及1月8日观察 |
@@ -64,7 +66,7 @@
 | Clash Verge Rev 节点全超时、日志报 `couldn't find ip` | 节点服务器域名在运行配置 DNS 覆写后得不到 A 地址；一般网页域名解析失败仍由旧页承接，已解析后的 DIRECT IPv6 无路由由3日专项承接 | [节点域名DNS空结果专项](https://jiedianshouce.com/articles/clash-verge-rev-node-dns-couldnt-find-ip/)；12月4日上线，上游#8821为限定环境的开放报告，GSC当期状态未知，拟12月11日、18日观察 |
 | 2026-12-04 免费节点批次 | 20份公开配置的双出口短测、固定下载与已观察IPv4出口的两家地区来源证据；日期页不替代固定入口 | [12月4日测试记录](https://jiedianshouce.com/free-nodes/2026-12-04/)；GSC索引与展示未知 |
 | Clash Verge Rev 订阅写`ipv6:false`而DIRECT IPv6报`no route to host` | 对照订阅与运行配置、已解析地址后的DIRECT IPv6路由；一般DNS失败仍由旧页承接 | [IPv6配置覆盖专项](https://jiedianshouce.com/articles/clash-verge-rev-ipv6-false-overridden-direct-no-route/)；12月3日上线，上游#8816为单个开放报告，GSC当期索引与展示未知，拟12月10日、17日观察 |
-| 代理已连接但DNS解析失败 | 解析器、DoH、缓存、规则及系统网络分流；12月3日补DIRECT IPv6无路由出口，12月4日补节点服务器域名空A结果出口 | [DNS解析故障总页](https://jiedianshouce.com/articles/proxy-dns-failure/)；保留URL、标题、H1和canonical，GSC当期逐查询状态未知 |
+| 代理已连接但DNS解析失败 | 解析器、DoH、缓存、规则及系统网络分流；内网域名策略错位由专项承接 | [DNS解析故障总页](https://jiedianshouce.com/articles/proxy-dns-failure/)；12月27日深修，保留URL、标题、H1、首次发布日期和canonical，GSC逐查询状态未知 |
 | 2026-12-03 免费节点批次 | 20份公开配置的双出口短测、固定下载及已观察IPv4出口的两家地区来源证据；日期页不替代固定入口 | [12月3日测试记录](https://jiedianshouce.com/free-nodes/2026-12-03/)；GSC索引与展示未知 |
 | Clash Verge Rev Windows 启动报 `C:\Windows\Temp` 路径错误 | 启动阶段提示指定系统临时目录路径错误；不承接服务安装、TUN断网或任务栏唤醒 | [临时目录路径错误专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-temp-missing-startup/)；12月2日上线，上游#8796为单个开放报告，GSC索引与展示未知，拟12月9日、16日观察 |
 | Clash Verge Rev 安装服务失败 / `program not found` | 点击安装服务后的权限诊断、错误原文与服务/核心实际状态；启动阶段指定临时目录错误由专项承接 | [安装服务失败总页](https://jiedianshouce.com/articles/clash-verge-rev-service-install-failed/)；12月2日全文深修，主URL、标题、H1和canonical保持原样，GSC逐查询状态未知 |

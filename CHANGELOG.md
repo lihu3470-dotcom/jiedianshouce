@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-27
+
+- 上线[Clash Verge Rev 内网域名未走 system 的 nameserver-policy 排查](https://jiedianshouce.com/articles/clash-verge-rev-nameserver-policy-order-private-domain/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-nameserver-policy-order-private-domain/)；深修[DNS 故障总指南](https://jiedianshouce.com/articles/proxy-dns-failure/)，加入源配置、运行配置和实际 DNS 查询路径的分流。#9085 是单用户报告，显示顺序变化并未获确认是根因；本站未独立复现。
+- [27日免费节点](https://jiedianshouce.com/free-nodes/2026-12-27/)上线20份，覆盖20个已观察 IPv4 出口地区、5个公开来源。13个公开源可读，跨历史去重后2733个新端点；240份真实代理预筛、174份通过；100份配置在两台不同公网出口主机上各做10次HTTPS请求与固定262144字节下载，90份双端达标，89份首次地区核验合格。入选20份共400/400次HTTPS请求成功、40/40次固定下载成功；北京时间00:13:51—00:19:29测试、00:22:19—00:22:53地区复核。未做目标客户端实机导入、IPv6地区或海豚测速，短测不保证当前可用。
+- 50/50个发布文件线上字节一致，326个sitemap页面为HTTP 200、单H1、自canonical；robots、搜索与机场两页HTTP 200，最新YAML含20份。机场榜单与枫叶详情部署前后文件哈希不变。英文YAML验证工具页补上与全站一致的统计标签，覆盖检查326/326页通过。IndexNow定向提交3个可索引页面，四个端点返回200。
+- Search Console 最近可用完整日为12月24日；12月18—24日全站78展示、0点击，查询表仅露出“ipc error”1展示；网页索引现值未取得，不推断新文收录。计划2027年1月3日与1月10日复看。机场16个公开外链13个HTTP 200、3个403；受限入口为Nexitally、TAGSS和WgetCloud，403不代表停运，本批未改商业展示。
+
 ## 2026-12-26
 
 - 上线[macOS iPhone USB 切到同手机 Wi-Fi 热点后 TUN 断流](https://jiedianshouce.com/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)；深修[英文 TUN 总指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)，区分网络切换、直连基线、代理流量与 DNS 日志。#9091 是单用户间歇报告，开发补丁不代表正式版已修复；本站未独立复现。
