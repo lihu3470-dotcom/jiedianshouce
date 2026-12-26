@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-26
+
+- 上线[macOS iPhone USB 切到同手机 Wi-Fi 热点后 TUN 断流](https://jiedianshouce.com/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)；深修[英文 TUN 总指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)，区分网络切换、直连基线、代理流量与 DNS 日志。#9091 是单用户间歇报告，开发补丁不代表正式版已修复；本站未独立复现。
+- [26日免费节点](https://jiedianshouce.com/free-nodes/2026-12-26/)上线20份，覆盖20个已观察 IPv4 出口地区、7个公开来源。13个公开源可读、跨历史去重后3303个新端点；240份真实代理预筛、129份通过；两台不同公网出口主机对100份配置各做10次HTTPS请求及固定262144字节下载，93份双端达标、89份首次地区核验合格。入选20份共400/400次HTTPS请求成功、40/40次固定下载成功；北京时间12:09:09—12:18:55测试、12:21:14—12:21:48地区复核。未做目标客户端实机导入、IPv6地区或海豚测速，短测不保证当前可用。
+- 49/49个发布文件线上字节一致、324个sitemap页面为HTTP 200、单H1、自canonical；robots、搜索与机场两页HTTP 200，最新YAML含20份。机场榜单与枫叶详情部署前后文件哈希不变；16个机场公开外链13个HTTP 200、3个403，403不代表停运。IndexNow定向提交3个可索引页面，四个端点返回200。
+- Search Console 最近可用完整日为12月24日；12月18—24日全站78展示、0点击；英文通用TUN页3展示、0点击。网页索引现值未取得，不推断新文收录；计划2027年1月2日与1月9日复看。全站统计标签检查323/324页通过，既有英文YAML验证工具页缺标签，后续单独修复。
+
 ## 2026-12-25
 
 - 上线[macOS 全屏时 Clash Verge Rev 托盘菜单不弹出](https://jiedianshouce.com/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)。上游 #9063 为单用户报告，菜单图标点击事件与可见菜单分开判断；单屏报告没有与 tray-icon #318 副屏提案确立共同根因。在[客户端教程](https://jiedianshouce.com/tools/clash-verge-rev/)增补三状态对照、脱敏日志要求和独立复现边界，修复既有故障索引误嵌入示意界面的结构，保持原URL、标题与H1。

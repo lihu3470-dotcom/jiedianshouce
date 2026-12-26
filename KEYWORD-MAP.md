@@ -6,6 +6,8 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| macOS 从 iPhone USB 共享切到同手机 Wi-Fi 热点后 TUN 仍开但 HTTPS 断流 | 用直连基线、网络切换时间和一次 TUN 重启对照间歇故障；#9091 单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)；12月26日上线，索引与展示未知，拟1月2日和1月9日观察 |
+| 2026-12-26 免费节点批次 | 20份公开配置的双出口HTTPS与固定下载，记录20个已观察IPv4出口地区 | [26日记录](https://jiedianshouce.com/free-nodes/2026-12-26/)；GSC索引与展示未知 |
 | macOS 全屏 Space 点击 Clash Verge Rev 菜单栏图标无菜单 | 对照主窗口打开/隐藏、普通桌面/原生全屏与托盘事件日志；#9063单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/)；12月25日上线，GSC索引与展示未知，拟1月1日及1月8日观察 |
 | Clash Verge Rev 安装与故障总教程 | 保留安装、订阅、系统代理/TUN与退出恢复的主意图；增补macOS菜单故障简表和专项内链 | [既有教程](https://jiedianshouce.com/tools/clash-verge-rev/)；12月25日实质修订，GSC新数据未取得 |
 | 2026-12-25 免费节点批次 | 20份公开配置双出口HTTPS、固定下载与已观察IPv4出口双来源地区记录 | [25日记录](https://jiedianshouce.com/free-nodes/2026-12-25/)；GSC索引与展示未知 |
@@ -16,7 +18,7 @@
 | 免费节点延迟显示正常但页面打不开 | 核对测试方法、真实代理HTTPS、DNS/TLS及固定下载；不从直接IP请求单独推断DNS | [既有英文指南](https://jiedianshouce.com/en/articles/free-node-not-working/)；12月14—20日3展示、0点击、平均排名11.7，12月23日深修 |
 | 2026-12-23 免费节点批次 | 20份公开配置双出口HTTPS、固定下载与已观察IPv4出口双来源地区记录 | [23日记录](https://jiedianshouce.com/free-nodes/2026-12-23/)；GSC索引与展示未知 |
 | Clash Verge Rev 切换模式后 TUN 网卡短暂监听并消失 | 区分系统代理成功、运行内核状态、虚拟网卡生命周期和有效路由；#9025 为单用户单次报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-adapter-disappears-after-mode-switch/)；12月22日上线，GSC新文索引与展示未知，拟12月29日和1月5日观察 |
-| Clash Verge Rev TUN 已开启但无网络 | 系统代理基线、内核运行状态、适配器、路由及DNS的通用排障；短暂监听后消失由专项承接 | [既有英文总指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)；12月13—19日4展示、0点击、平均排名6.2，12月22日深修 |
+| Clash Verge Rev TUN 已开启但无网络 | 系统代理基线、内核运行状态、适配器、路由及DNS的通用排障；iPhone网络切换个案由专项承接 | [既有英文总指南](https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/)；12月18—24日3展示、0点击，12月26日深修 |
 | 2026-12-22 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与已观察IPv4出口双来源地区短测记录；日期页不替代固定总入口 | [12月22日记录](https://jiedianshouce.com/free-nodes/2026-12-22/)；GSC索引与展示未知 |
 | Clash Verge Rev Netflix 解锁测试地区与代理出口不符 | 分辨 Fast.com CDN、代理出口和 Netflix 实际片库；上游 #9032 为单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-netflix-unlock-country-mismatch/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-netflix-unlock-country-mismatch/)；12月21日上线，GSC新文索引与展示未知，拟12月28日及1月4日观察 |
 | 选择节点地区 | 核对代理出口与目标服务观察，区分网络路径、CDN和片库 | [既有英文指南](https://jiedianshouce.com/en/articles/choose-node-region/)；11月23日至12月20日98展示、0点击、平均排名10.5，12月21日深修 |

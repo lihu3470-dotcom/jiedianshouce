@@ -51,7 +51,7 @@
 <url><loc>https://jiedianshouce.com/airports/yuzhouyun/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/airports/guangnianti/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/airports/wuyou/</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://jiedianshouce.com/airports/nexitally/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://jiedianshouce.com/airports/nexitally/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://jiedianshouce.com/airports/twilight/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/airports/tag/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/airports/wgetcloud/</loc><lastmod>2026-12-16</lastmod></url>
@@ -117,7 +117,7 @@
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-service-core-ipc-timeout-retry/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-service-install-failed/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-set-system-dns-failed-exit-code-1/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/v2rayn-tun-mode-no-internet/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/flclash-config-yaml-empty-profile-switch/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/hiddify-warp-parseprefix-empty-ip/</loc><lastmod>2026-12-22</lastmod></url>
@@ -189,7 +189,7 @@
 <url><loc>https://jiedianshouce.com/en/articles/v2rayn-ubuntu-2204-e-sqlite3-glibc-abi-dt-relr/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/v2rayng-connected-no-internet/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/vpn-privacy-limits/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://jiedianshouce.com/en/free-nodes/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/free-nodes/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/tools/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/tools/clash-verge-rev/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/tools/flclash/</loc><lastmod>2026-12-16</lastmod></url>
@@ -322,4 +322,6 @@
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-startup-disabled-still-launches-windows-11/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-macos-fullscreen-tray-menu-not-opening/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://jiedianshouce.com/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
