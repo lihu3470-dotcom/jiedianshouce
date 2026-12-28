@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-29
+
+- 上线[Clash Verge Rev 更新 Mihomo 创建暂存文件报 os error 5](https://jiedianshouce.com/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)；深修[os error 32 指南](https://jiedianshouce.com/articles/clash-verge-rev-windows-mihomo-upgrade-os-error-32/)，按暂存文件创建拒绝与文件发布共享冲突分流。上游 #9118 为单用户报告，本站未独立复现，未确认具体拒绝者或通用修复。
+- [29日免费节点](https://jiedianshouce.com/free-nodes/2026-12-29/)上线20份，覆盖15个已观察 IPv4 出口地区、6个公开来源。13个公开源可读，排除本地可查历史端点后3097个新候选；240份真实代理预筛、132份通过；100份配置在两个不同公网出口各做10次HTTPS请求与固定262144字节下载，39份双端达标、38份首次地区核验合格。入选20份合计399/400次HTTPS请求成功、40/40次固定下载成功；19个不同IPv4出口由两家地理来源再次核对，部分配置共用出口。短测不保证当前可用；未做客户端实机导入、IPv6地区或海豚测速。
+- 47/47个发布文件线上字节一致，330/330个sitemap页面HTTP 200、单H1、自canonical；robots、搜索及机场两页HTTP 200，最新YAML含20份。机场榜单与枫叶详情部署前后哈希不变。IndexNow定向提交3个可索引页面，四端点返回200。F190完整预览复审接受了最终修订版。
+- Search Console 最近可用完整日为12月26日；12月20—26日全站78展示、0点击，网页索引现值未取得，不推断新文已收录。计划2027年1月5日与1月12日复看。机场16个公开外链13个HTTP 200、3个403；403不代表停运，本批未改商业展示。
+
 ## 2026-12-27
 
 - 上线[Clash Verge Rev 内网域名未走 system 的 nameserver-policy 排查](https://jiedianshouce.com/articles/clash-verge-rev-nameserver-policy-order-private-domain/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-nameserver-policy-order-private-domain/)；深修[DNS 故障总指南](https://jiedianshouce.com/articles/proxy-dns-failure/)，加入源配置、运行配置和实际 DNS 查询路径的分流。#9085 是单用户报告，显示顺序变化并未获确认是根因；本站未独立复现。
