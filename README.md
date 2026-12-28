@@ -6,12 +6,12 @@
 
 ## 最新更新
 
-**2026-12-27**
+**2026-12-29**
 
-- 新增 [Clash Verge Rev 内网域名 DNS 策略排查](https://jiedianshouce.com/articles/clash-verge-rev-nameserver-policy-order-private-domain/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-nameserver-policy-order-private-domain/)；深修[DNS 故障总指南](https://jiedianshouce.com/articles/proxy-dns-failure/)。上游 #9085 为单用户报告，本站未独立复现。
-- [12月27日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-27/)上线20份，覆盖20个已观察 IPv4 出口地区、5个公开来源；短测不保证当前可用。
-- 50个生产文件和326个 sitemap 页面验收通过；英文 YAML 验证工具页统计标签已补齐。机场榜单与枫叶详情保持稳定；Search Console 网页索引现值未取得。
-- GitHub 仅记录公开方法、数量和验收结果，不存放节点配置、原始出口 IP 或未脱敏日志。
+- 新增 [Clash Verge Rev 更新 Mihomo 报 os error 5](https://jiedianshouce.com/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)及[英文版](https://jiedianshouce.com/en/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)；深修[os error 32 指南](https://jiedianshouce.com/articles/clash-verge-rev-windows-mihomo-upgrade-os-error-32/)。#9118 为单用户报告，未确认根因或通用修复。
+- [12月29日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-29/)上线20份，覆盖15个已观察 IPv4 出口地区、6个公开来源；短测不保证当前可用。
+- 47个生产文件线上字节一致，330个 sitemap 页面验收通过。机场榜单与枫叶详情文件哈希不变；Search Console 网页索引现值未取得。
+- GitHub 只记录公开方法、数量和验收结果，不存放节点配置、原始出口 IP 或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
 每日发布前后的强制检查见 [每日发布一致性清单](docs/DAILY-PUBLISH-CHECKLIST.md)。
