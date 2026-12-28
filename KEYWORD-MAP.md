@@ -6,6 +6,8 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev 更新 Mihomo 创建 .tmp 报 os error 5 | 区分创建暂存文件被拒绝与文件替换共享冲突；#9118为单用户报告，具体根因未确认 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)；12月29日上线，索引与展示未知，拟1月5日和1月12日观察 |
+| 2026-12-29 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载和15个已观察IPv4出口地区；19个不同出口IP覆盖20份配置 | [29日记录](https://jiedianshouce.com/free-nodes/2026-12-29/)；GSC索引与展示未知 |
 | Clash Verge Rev 内网域名未走 system，nameserver-policy 与实际 DNS 查询不一致 | 对照源 YAML、合并运行配置、内网系统解析和实际 DoH 上游；#9085 为单用户报告，排序因果未确认 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-nameserver-policy-order-private-domain/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-nameserver-policy-order-private-domain/)；12月27日上线，索引与展示未知，拟1月3日和1月10日观察 |
 | 2026-12-27 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载和20个已观察IPv4出口地区 | [27日记录](https://jiedianshouce.com/free-nodes/2026-12-27/)；GSC索引与展示未知 |
 | macOS 从 iPhone USB 共享切到同手机 Wi-Fi 热点后 TUN 仍开但 HTTPS 断流 | 用直连基线、网络切换时间和一次 TUN 重启对照间歇故障；#9091 单用户报告 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-iphone-usb-wifi-handoff-tun-stops/)；12月26日上线，索引与展示未知，拟1月2日和1月9日观察 |
