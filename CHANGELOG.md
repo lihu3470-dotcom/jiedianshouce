@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-30
+
+- 上线[Clash Verge Rev Intel Mac 安装后 helper 签名资源错误](https://jiedianshouce.com/articles/clash-verge-rev-macos-helper-signature-no-resources/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-helper-signature-no-resources/)；深修[英文服务安装指南](https://jiedianshouce.com/en/articles/clash-verge-rev-service-install-failed/)，新增 macOS 分流并修正旧页无依据的清理建议，首次发布日期仍为2026-11-14。上游 #9129 为单用户报告；没有重启测试、维护者确认根因或通用修复。
+- [30日免费节点](https://jiedianshouce.com/free-nodes/2026-12-30/)上线20份，覆盖20个已观察 IPv4 出口地区和7个公开来源。13个公开源可读，排除本地可查历史端点后3093个新候选；240份真实代理预筛、155份通过；110份在两个不同公网出口各做10次HTTPS请求及固定262144字节下载，70份双端达标并通过首次地区核验，最终选20份。入选配置合计398/400次HTTPS请求和40/40次固定下载成功；20个不同IPv4出口经两家地区来源复核。北京时间00:05:47—00:10:55短测、00:15:33—00:16:06地区复核；00:38:58上线。短测不保证当前可用，未做客户端实机导入、IPv6地区核验或海豚测速。
+- 48/48个发布文件线上字节一致、332个sitemap页面HTTP 200、单H1、自canonical；robots、搜索及机场两页HTTP 200，最新YAML含20份。机场榜单与枫叶详情部署前后哈希不变。新中英文页和深修旧页的官方SEO检查通过，hreflang检查无重复或错配；F190复审意见已逐项处理。
+- Search Console 最近可用完整日为12月27日；12月21—27日全站87展示、0点击，网页索引现值未取得，不推断新文已收录。计划2027年1月6日与1月13日复看。机场16个公开外链13个HTTP 200、3个403；403不代表停运，商业展示未改。
+
 ## 2026-12-29
 
 - 上线[Clash Verge Rev 更新 Mihomo 创建暂存文件报 os error 5](https://jiedianshouce.com/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)；深修[os error 32 指南](https://jiedianshouce.com/articles/clash-verge-rev-windows-mihomo-upgrade-os-error-32/)，按暂存文件创建拒绝与文件发布共享冲突分流。上游 #9118 为单用户报告，本站未独立复现，未确认具体拒绝者或通用修复。

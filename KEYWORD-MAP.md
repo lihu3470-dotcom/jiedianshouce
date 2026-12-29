@@ -6,6 +6,8 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev Intel Mac 安装后 helper 报 code has no resources | 分开核对安装提示、当前服务运行状态、原包和已安装 bundle 的严格签名结果；#9129 无确认根因或重启结果 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-macos-helper-signature-no-resources/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-helper-signature-no-resources/)；12月30日上线，索引与展示未知，拟1月6日和1月13日观察 |
+| 2026-12-30 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与20个已观察IPv4出口地区记录 | [30日记录](https://jiedianshouce.com/free-nodes/2026-12-30/)；短测有时效，GSC索引与展示未知 |
 | Clash Verge Rev 更新 Mihomo 创建 .tmp 报 os error 5 | 区分创建暂存文件被拒绝与文件替换共享冲突；#9118为单用户报告，具体根因未确认 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)；12月29日上线，索引与展示未知，拟1月5日和1月12日观察 |
 | 2026-12-29 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载和15个已观察IPv4出口地区；19个不同出口IP覆盖20份配置 | [29日记录](https://jiedianshouce.com/free-nodes/2026-12-29/)；GSC索引与展示未知 |
 | Clash Verge Rev 内网域名未走 system，nameserver-policy 与实际 DNS 查询不一致 | 对照源 YAML、合并运行配置、内网系统解析和实际 DoH 上游；#9085 为单用户报告，排序因果未确认 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-nameserver-policy-order-private-domain/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-nameserver-policy-order-private-domain/)；12月27日上线，索引与展示未知，拟1月3日和1月10日观察 |

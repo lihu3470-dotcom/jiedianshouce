@@ -6,12 +6,11 @@
 
 ## 最新更新
 
-**2026-12-29**
+**2026-12-30**
 
-- 新增 [Clash Verge Rev 更新 Mihomo 报 os error 5](https://jiedianshouce.com/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)及[英文版](https://jiedianshouce.com/en/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)；深修[os error 32 指南](https://jiedianshouce.com/articles/clash-verge-rev-windows-mihomo-upgrade-os-error-32/)。#9118 为单用户报告，未确认根因或通用修复。
-- [12月29日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-29/)上线20份，覆盖15个已观察 IPv4 出口地区、6个公开来源；短测不保证当前可用。
-- 47个生产文件线上字节一致，330个 sitemap 页面验收通过。机场榜单与枫叶详情文件哈希不变；Search Console 网页索引现值未取得。
-- GitHub 只记录公开方法、数量和验收结果，不存放节点配置、原始出口 IP 或未脱敏日志。
+- 新增 [Clash Verge Rev Intel Mac helper 签名资源错误](https://jiedianshouce.com/articles/clash-verge-rev-macos-helper-signature-no-resources/)及[英文版](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-helper-signature-no-resources/)；深修[英文服务安装指南](https://jiedianshouce.com/en/articles/clash-verge-rev-service-install-failed/)。#9129 是单用户报告，未测试重启，也没有确认根因或修复。
+- [12月30日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-30/)上线20份，覆盖20个已观察 IPv4 出口地区、7个公开来源；短测不保证当前可用。
+- 机场榜单与枫叶详情文件哈希不变；Search Console 网页索引现值未取得。GitHub 不存放节点配置、原始出口 IP 或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
 每日发布前后的强制检查见 [每日发布一致性清单](docs/DAILY-PUBLISH-CHECKLIST.md)。
