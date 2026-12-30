@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-31
+
+- 上线 Clash Verge Rev 流式 YAML 生成 `type: reject` 的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-flow-yaml-generated-type-reject/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-flow-yaml-generated-type-reject/)；深修[英文远程配置无效指南](https://jiedianshouce.com/en/articles/clash-verge-rev-remote-profile-invalid-yaml/)，保留 URL、标题、H1、canonical 与首次发布日期 2026-11-14。#9155 仅为单用户报告，`v2.6.1+autobuild` 是复现请求，未被证明修复。
+- [31日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-31/)发布20份，覆盖18个已观察 IPv4 出口地区、5个公开来源。13个公开来源可读；排除本地历史后2877个新端点，240份真实代理预筛、152份通过；110份在两个不同公网出口各做10次HTTPS请求与262144字节固定下载，53份经双端与地区初核合格，选20份。入选合计本机198/200次、VPS200/200次HTTPS请求成功，固定下载40/40次成功；19个不同IPv4出口经两家地区来源再次核验一致。北京时间02:45:18—02:51:20短测，02:53:12—02:53:44地区复核。未做客户端实机导入、IPv6出口地区核验或海豚测速，短测不保证目前可用。
+- 48/48个发布文件线上字节一致、334个sitemap页面HTTP 200、单H1、自canonical；robots、搜索及机场两页HTTP 200。机场榜单与枫叶详情哈希不变；中英文新文及英文旧文的官方SEO检查通过，hreflang无重复或错配。
+- Search Console 最近完整日为12月28日，12月22—28日全站88展示、0点击；网页索引现值未取得，不推断新文已收录。计划2027年1月7日和1月14日复看。机场16个公开外链13个HTTP 200、3个403；403不代表停运，商业展示未改。
+
 ## 2026-12-30
 
 - 上线[Clash Verge Rev Intel Mac 安装后 helper 签名资源错误](https://jiedianshouce.com/articles/clash-verge-rev-macos-helper-signature-no-resources/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-helper-signature-no-resources/)；深修[英文服务安装指南](https://jiedianshouce.com/en/articles/clash-verge-rev-service-install-failed/)，新增 macOS 分流并修正旧页无依据的清理建议，首次发布日期仍为2026-11-14。上游 #9129 为单用户报告；没有重启测试、维护者确认根因或通用修复。

@@ -6,6 +6,8 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev 流式 YAML 生成 type: reject 空壳节点 | 对照可解析的源订阅与生成配置，区分远程响应无效和生成阶段字段丢失；#9155无确认根因或修复 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-flow-yaml-generated-type-reject/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-flow-yaml-generated-type-reject/)；12月31日上线，索引与展示未知，拟1月7日及1月14日观察 |
+| 2026-12-31 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与18个已观察IPv4出口地区记录 | [31日免费节点记录](https://jiedianshouce.com/free-nodes/2026-12-31/)；短测有时效，GSC索引与展示未知 |
 | Clash Verge Rev Intel Mac 安装后 helper 报 code has no resources | 分开核对安装提示、当前服务运行状态、原包和已安装 bundle 的严格签名结果；#9129 无确认根因或重启结果 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-macos-helper-signature-no-resources/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-macos-helper-signature-no-resources/)；12月30日上线，索引与展示未知，拟1月6日和1月13日观察 |
 | 2026-12-30 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与20个已观察IPv4出口地区记录 | [30日记录](https://jiedianshouce.com/free-nodes/2026-12-30/)；短测有时效，GSC索引与展示未知 |
 | Clash Verge Rev 更新 Mihomo 创建 .tmp 报 os error 5 | 区分创建暂存文件被拒绝与文件替换共享冲突；#9118为单用户报告，具体根因未确认 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-mihomo-upgrade-os-error-5/)；12月29日上线，索引与展示未知，拟1月5日和1月12日观察 |
