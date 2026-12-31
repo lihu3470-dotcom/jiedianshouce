@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2027-01-01
+
+- 上线 Clash Verge Rev 轻量模式快捷键占用的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/)；深修[英文 IPC 超时指南](https://jiedianshouce.com/en/articles/clash-verge-rev-service-core-ipc-timeout-retry/)，保留原 URL、标题、H1、canonical 和首次发布日期 2026-11-14。#9165 仅为单用户报告，#9169 仍开放且未跑完整客户端，未确认正式版修复。
+- [1日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-01/)发布20份，覆盖15个已观察 IPv4 出口地区、6个公开来源。13个公开源可读；跨本地历史去重后2780个新端点，240份真实代理预筛、184份通过，184份在两个公网出口各做10次 HTTPS 请求，175份两端请求与103392字节固定文件下载达标。入选20份合计本机198/200次、VPS199/200次HTTPS请求成功，固定下载40/40次成功；20个已观察IPv4出口由两家地区来源复核一致。北京时间00:05:14—00:15:42短测、00:20:36—00:21:05地区复核。Cloudflare下载目标曾返回403，统一改用本站同一静态文件，不将403写作节点丢包。短测不保证目前可用；未做客户端实机导入、IPv6地区核验或海豚测速。
+- F190实际页面审查提出的旧文TUN建议、目录文字和节点地区标签已修正。48/48个发布文件与线上字节一致，336/336个sitemap页面HTTP 200、单H1、自canonical；robots、搜索及机场两页HTTP 200，最新YAML含20份。机场榜单与枫叶详情部署前后哈希不变。官方SEO检查3页通过，hreflang无重复或错配。IndexNow定向提交3个可索引页面，四端点返回200、202、200、200。
+- Search Console最近完整日为2026年12月29日，12月23—29日全站92展示、1点击；英文IPC旧页近7日3展示、0点击、平均排名24.7。网页索引现值未取得，不推断新文已收录。计划1月8日与1月15日复看。机场16个公开外链13个HTTP 200、3个403；403不代表停运，商业展示未改。
+
 ## 2026-12-31
 
 - 上线 Clash Verge Rev 流式 YAML 生成 `type: reject` 的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-flow-yaml-generated-type-reject/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-flow-yaml-generated-type-reject/)；深修[英文远程配置无效指南](https://jiedianshouce.com/en/articles/clash-verge-rev-remote-profile-invalid-yaml/)，保留 URL、标题、H1、canonical 与首次发布日期 2026-11-14。#9155 仅为单用户报告，`v2.6.1+autobuild` 是复现请求，未被证明修复。

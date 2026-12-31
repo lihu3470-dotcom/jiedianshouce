@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jiedianshouce.com/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://jiedianshouce.com/free-nodes/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://jiedianshouce.com/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jiedianshouce.com/free-nodes/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/free-nodes-import-v2rayn/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/free-nodes-import-clash-verge-rev/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/tools/karing/</loc><lastmod>2026-12-27</lastmod></url>
@@ -114,7 +114,7 @@
 <url><loc>https://jiedianshouce.com/en/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-cannot-select-profile-socket-error/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-remote-profile-invalid-yaml/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-service-core-ipc-timeout-retry/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-service-core-ipc-timeout-retry/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-service-install-failed/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-set-system-dns-failed-exit-code-1/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-tun-not-working/</loc><lastmod>2026-12-27</lastmod></url>
@@ -189,7 +189,7 @@
 <url><loc>https://jiedianshouce.com/en/articles/v2rayn-ubuntu-2204-e-sqlite3-glibc-abi-dt-relr/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/v2rayng-connected-no-internet/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/vpn-privacy-limits/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://jiedianshouce.com/en/free-nodes/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/free-nodes/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/tools/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/tools/clash-verge-rev/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/tools/flclash/</loc><lastmod>2026-12-16</lastmod></url>
@@ -334,4 +334,6 @@
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-macos-helper-signature-no-resources/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/clash-verge-rev-flow-yaml-generated-type-reject/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-flow-yaml-generated-type-reject/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://jiedianshouce.com/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
