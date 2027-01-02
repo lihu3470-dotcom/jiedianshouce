@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2027-01-02
+
+- 上线 Clash Verge Rev KDE 托盘 Title 空白的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-kde-tray-title-empty/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-kde-tray-title-empty/)；深修[中文免费节点导入指南](https://jiedianshouce.com/articles/free-nodes-import-clash-verge-rev/)，保留其 URL、标题、H1、canonical 和结构化首次发布日期。#9182 是单用户报告，`set_title()` 原因未证实，本站未复现。
+- [2日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-02/)发布20份，来自5个公开来源，覆盖20个已观察 IPv4 出口地区。13个公开源可读；跨历史去重后3092个新端点，240份真实代理预筛、124份通过，110份双出口各10次HTTPS请求与固定103392字节下载，104份双端达标。入选20份合计本机200/200次、VPS199/200次HTTPS成功，固定下载40/40次成功；20个出口由两家地理来源复核一致。北京时间12:21:31—12:29:12短测，12:32:28—12:32:57地区复核。短测不保证目前可用；未做客户端实机导入、IPv6地区核验或海豚测速。
+- F190实际页面意见已修正。48/48个发布文件线上字节一致，338/338个sitemap页面HTTP 200、单H1、自canonical；robots、搜索与机场两页HTTP 200，最新YAML含20份。官方SEO检查3页PASS，hreflang无重复或错配；移动与桌面12个视口检查无溢出或破图。机场榜单与枫叶详情部署前后哈希不变。IndexNow定向提交3个可索引页面，四个端点均返回200。
+- Search Console 最近完整日为2026-12-31，12月25—31日全站85展示、2点击、CTR约2.35%；中文导入页12展示、0点击、页面平均排名约1.9。查询列表不完整，网页索引现值未取得。计划1月9日与1月16日观察。机场16个公开外链13个200、3个403，未改商业展示。
+
 ## 2027-01-01
 
 - 上线 Clash Verge Rev 轻量模式快捷键占用的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/)；深修[英文 IPC 超时指南](https://jiedianshouce.com/en/articles/clash-verge-rev-service-core-ipc-timeout-retry/)，保留原 URL、标题、H1、canonical 和首次发布日期 2026-11-14。#9165 仅为单用户报告，#9169 仍开放且未跑完整客户端，未确认正式版修复。

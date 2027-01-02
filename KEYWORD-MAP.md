@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev KDE Plasma 托盘 Title 为空 | 可见图标但无应用名称；核对 StatusNotifierItem Title，与图标消失、菜单失效及代理故障区分。#9182 单用户报告，根因未证实 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-kde-tray-title-empty/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-kde-tray-title-empty/)；1月2日上线，索引与展示未知，拟1月9日及1月16日观察 |
+| 2027-01-02 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与20个已观察IPv4出口地区记录 | [2日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-02/)；短测有时效，不作为独立排名页，GSC索引与展示未知 |
+| 免费节点导入 Clash Verge Rev 后更新成功仍是旧节点 | 对照最新 YAML 文件、活动配置、代理组与真实 HTTPS 转发；不以拉取成功判断可用 | [既有中文导入指南](https://jiedianshouce.com/articles/free-nodes-import-clash-verge-rev/)；12月25—31日页面12展示、0点击，1月2日深修，索引状态未知 |
 | Clash Verge Rev Windows 轻量模式快捷键被占用 | 对照托盘进入、快捷键进入和删除绑定后的同一按键；#9165单用户报告、#9169开放PR不代表正式修复 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/)；1月1日上线，索引与展示未知，拟1月8日及1月15日观察 |
 | 2027-01-01 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与15个已观察IPv4出口地区记录 | [1日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-01/)；短测有时效，GSC索引与展示未知 |
 | Clash Verge Rev 流式 YAML 生成 type: reject 空壳节点 | 对照可解析的源订阅与生成配置，区分远程响应无效和生成阶段字段丢失；#9155无确认根因或修复 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-flow-yaml-generated-type-reject/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-flow-yaml-generated-type-reject/)；12月31日上线，索引与展示未知，拟1月7日及1月14日观察 |

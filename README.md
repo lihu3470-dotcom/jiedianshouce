@@ -6,10 +6,10 @@
 
 ## 最新更新
 
-**2027-01-01**
+**2027-01-02**
 
-- 新增 Clash Verge Rev 轻量模式快捷键占用的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/)；深修[英文 IPC 超时指南](https://jiedianshouce.com/en/articles/clash-verge-rev-service-core-ipc-timeout-retry/)，补首次超时后自动重试的最终状态核对。#9165 为单用户报告，#9169 仍是开放 PR，不能当作正式修复。
-- [1月1日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-01/)发布20份，覆盖15个已观察 IPv4 出口地区、6个公开来源；双出口短测不保证当前可用。
+- 新增 Clash Verge Rev KDE 托盘 Title 空白的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-kde-tray-title-empty/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-kde-tray-title-empty/)；深修[免费节点导入指南](https://jiedianshouce.com/articles/free-nodes-import-clash-verge-rev/)，补配置更新、活动配置与真实转发的对照。#9182 仅为单用户报告，本站未复现或确认修复。
+- [1月2日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-02/)发布20份，来自5个公开来源，覆盖20个已观察 IPv4 出口地区；双出口短测不保证当前可用。
 - 机场榜单与枫叶详情文件哈希不变。Search Console 网页索引现值未取得；GitHub 不存放节点配置、原始出口 IP 或未脱敏日志。
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)，页面与主题对应关系见 [KEYWORD-MAP.md](KEYWORD-MAP.md)。
