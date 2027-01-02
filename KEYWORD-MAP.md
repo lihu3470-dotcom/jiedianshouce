@@ -6,6 +6,9 @@
 
 | 主题 | 主要搜索意图 | 主页面 |
 | --- | --- | --- |
+| Clash Verge Rev Linux TUN 服务安装时 pkexec /dev/tty 报错 | Fedora 45/niri 无 polkit 认证代理时区分授权链与安装后 TUN 网络故障；#9183 单用户报告，根因未独立确认 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-linux-polkit-pkexec-no-tty/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-linux-polkit-pkexec-no-tty/)；1月3日上线，索引与展示未知，拟1月10日和1月17日观察 |
+| 2027-01-03 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载及14个已观察IPv4出口地区记录 | [3日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-03/)；短测有时效，不作为独立排名页，GSC索引与展示未知 |
+| 免费节点导入 Clash Verge Rev 后活动配置仍是旧节点 | 对照最新YAML、日期快照、活动配置、代理组和真实HTTPS转发；区分下载/导入失败和空列表 | [既有英文导入指南](https://jiedianshouce.com/en/articles/free-nodes-import-clash-verge-rev/)；12月25—31日页面6展示、0点击，1月3日深修，索引现值未知 |
 | Clash Verge Rev KDE Plasma 托盘 Title 为空 | 可见图标但无应用名称；核对 StatusNotifierItem Title，与图标消失、菜单失效及代理故障区分。#9182 单用户报告，根因未证实 | [中文专项](https://jiedianshouce.com/articles/clash-verge-rev-kde-tray-title-empty/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-kde-tray-title-empty/)；1月2日上线，索引与展示未知，拟1月9日及1月16日观察 |
 | 2027-01-02 免费节点批次 | 20份公开配置的双出口HTTPS、固定下载与20个已观察IPv4出口地区记录 | [2日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-02/)；短测有时效，不作为独立排名页，GSC索引与展示未知 |
 | 免费节点导入 Clash Verge Rev 后更新成功仍是旧节点 | 对照最新 YAML 文件、活动配置、代理组与真实 HTTPS 转发；不以拉取成功判断可用 | [既有中文导入指南](https://jiedianshouce.com/articles/free-nodes-import-clash-verge-rev/)；12月25—31日页面12展示、0点击，1月2日深修，索引状态未知 |

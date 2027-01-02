@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2027-01-03
+
+- 上线 Clash Verge Rev Linux 安装 TUN 服务遇到 `pkexec /dev/tty` 与 sudo 密码错误的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-linux-polkit-pkexec-no-tty/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-linux-polkit-pkexec-no-tty/)；深修[英文免费节点导入指南](https://jiedianshouce.com/en/articles/free-nodes-import-clash-verge-rev/)，保留 URL、标题、H1、canonical 和首次发布日期。#9183 是单用户 Fedora 45/niri 报告，未独立复现；pkexec 官方手册仅支持认证代理行为说明。
+- [3日免费节点记录](https://jiedianshouce.com/free-nodes/2027-01-03/)发布20份，来自6个公开来源，覆盖14个已观察 IPv4 出口地区。13个公开源可读；跨历史去重后2677个新候选、240份真实代理预筛、188份通过、110份双出口正式测试、105份达到双端各至少9/10次HTTPS和固定103392字节下载门槛。入选合计本机200/200次、VPS199/200次HTTPS成功，下载40/40次成功；22个观察到的IPv4出口由两家地理来源核对一致。北京时间00:49:35—00:55:20短测、00:58:33—00:59:06地区复核。未做客户端实机导入、IPv6地区核验或海豚测速，短测不保证目前可用。
+- F190审查指出的旧文FAQ过度断言已修正。48/48个发布文件线上字节一致，340/340个sitemap页面HTTP 200、单H1、自canonical；robots、搜索与机场两页HTTP 200，最新YAML含20份。官方SEO检查三页PASS，hreflang无重复或错配，机场榜单与枫叶详情哈希不变。IndexNow定向提交3个可索引页面，四个端点返回200、202、200、200。
+- Search Console最近完整日为2026-12-31，12月25—31日全站85展示、2点击、CTR约2.35%；英文导入页6展示、0点击。查询表不完整，网页索引现值未取得。计划1月10日及1月17日观察；机场16个公开外链13个200、3个403，未改商业展示。
+
 ## 2027-01-02
 
 - 上线 Clash Verge Rev KDE 托盘 Title 空白的[中文专项](https://jiedianshouce.com/articles/clash-verge-rev-kde-tray-title-empty/)及[英文同题页](https://jiedianshouce.com/en/articles/clash-verge-rev-kde-tray-title-empty/)；深修[中文免费节点导入指南](https://jiedianshouce.com/articles/free-nodes-import-clash-verge-rev/)，保留其 URL、标题、H1、canonical 和结构化首次发布日期。#9182 是单用户报告，`set_title()` 原因未证实，本站未复现。

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jiedianshouce.com/</loc><lastmod>2027-01-02</lastmod></url>
-<url><loc>https://jiedianshouce.com/free-nodes/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://jiedianshouce.com/</loc><lastmod>2027-01-03</lastmod></url>
+<url><loc>https://jiedianshouce.com/free-nodes/</loc><lastmod>2027-01-03</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/free-nodes-import-v2rayn/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/free-nodes-import-clash-verge-rev/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://jiedianshouce.com/tools/karing/</loc><lastmod>2026-12-27</lastmod></url>
@@ -74,7 +74,7 @@
 <url><loc>https://jiedianshouce.com/authors/editorial-team/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/shadowrocket-connected-no-internet/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/v2rayng-connected-no-internet/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://jiedianshouce.com/free-nodes/archive/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://jiedianshouce.com/free-nodes/archive/</loc><lastmod>2027-01-03</lastmod></url>
 <url><loc>https://jiedianshouce.com/airports/iplc-iepl/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://jiedianshouce.com/updates/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jiedianshouce.com/updates/2026-10-26/</loc><lastmod>2026-12-16</lastmod></url>
@@ -277,7 +277,7 @@
 <url><loc>https://jiedianshouce.com/articles/clash-verge-rev-listener-port-invalid-range/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-listener-port-invalid-range/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-manual-config-proxy-groups-not-showing/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://jiedianshouce.com/en/articles/free-nodes-import-clash-verge-rev/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/articles/free-nodes-import-clash-verge-rev/</loc><lastmod>2027-01-03</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/clash-meta-tun-no-internet/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/clash-verge-rev-unsupported-proxy-type/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/sing-box-geosite-dat-not-found/</loc><lastmod>2026-12-22</lastmod></url>
@@ -338,4 +338,6 @@
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-windows-lightweight-hotkey-stuck/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jiedianshouce.com/articles/clash-verge-rev-kde-tray-title-empty/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-kde-tray-title-empty/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://jiedianshouce.com/articles/clash-verge-rev-linux-polkit-pkexec-no-tty/</loc><lastmod>2027-01-03</lastmod></url>
+<url><loc>https://jiedianshouce.com/en/articles/clash-verge-rev-linux-polkit-pkexec-no-tty/</loc><lastmod>2027-01-03</lastmod></url>
 </urlset>
